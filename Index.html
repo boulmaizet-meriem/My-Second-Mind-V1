@@ -1,20 +1,20 @@
-&lt;!DOCTYPE html&gt;
-&lt;html lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;
-&lt;head&gt;
-  &lt;meta charset=&quot;UTF-8&quot; /&gt;
-  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
-  &lt;title&gt;The Second Mind&lt;/title&gt;
-  &lt;meta name=&quot;theme-color&quot; content=&quot;#ec4899&quot; /&gt;
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Second Mind</title>
+  <meta name="theme-color" content="#ec4899" />
 
-  &lt;!-- Google Fonts --&gt;
-  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot; /&gt;
-  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin /&gt;
-  &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&amp;family=Dancing+Script:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot; /&gt;
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  &lt;!-- Lucide Icons (SVG-based, crisp everywhere) --&gt;
-  &lt;script src=&quot;https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js&quot;&gt;&lt;/script&gt;
+  <!-- Lucide Icons (SVG-based, crisp everywhere) -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 
-  &lt;style&gt;
+  <style>
     :root {
       --bg-blush: #fff5f8;
       --bg-rose: #ffe4ef;
@@ -29,20 +29,20 @@
       --text-muted: #8c5a73;
       --shadow-soft: 0 18px 45px rgba(236, 72, 153, 0.13);
       --shadow-card: 0 10px 30px rgba(190, 24, 93, 0.08);
-      --font-body: &#39;Plus Jakarta Sans&#39;, sans-serif;
-      --font-heading: &#39;Playfair Display&#39;, serif;
-      --font-script: &#39;Dancing Script&#39;, cursive;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-heading: 'Playfair Display', serif;
+      --font-script: 'Dancing Script', cursive;
     }
 
-    html[dir=&quot;rtl&quot;] {
-      --font-body: &#39;IBM Plex Sans Arabic&#39;, sans-serif;
-      --font-heading: &#39;Amiri&#39;, serif;
+    html[dir="rtl"] {
+      --font-body: 'IBM Plex Sans Arabic', sans-serif;
+      --font-heading: 'Amiri', serif;
       font-size: 16px;
     }
 
-    html[dir=&quot;rtl&quot;] .hero p,
-    html[dir=&quot;rtl&quot;] .form-textarea,
-    html[dir=&quot;rtl&quot;] .idea-excerpt {
+    html[dir="rtl"] .hero p,
+    html[dir="rtl"] .form-textarea,
+    html[dir="rtl"] .idea-excerpt {
       font-family: var(--font-heading);
       font-size: 1.08rem;
     }
@@ -265,7 +265,7 @@
     }
 
     .hero h1 {
-      font-family: &#39;Playfair Display&#39;, serif;
+      font-family: 'Playfair Display', serif;
       font-size: clamp(2.1rem, 5vw, 3.1rem);
       font-weight: 700;
       color: var(--text-main);
@@ -560,7 +560,7 @@
       cursor: not-allowed;
     }
 
-    /* Vault Header &amp; Filters */
+    /* Vault Header & Filters */
     .vault-controls {
       display: flex;
       flex-direction: column;
@@ -597,8 +597,8 @@
       pointer-events: none;
     }
 
-    html[dir=&quot;ltr&quot;] .search-box .search-ico { left: 14px; }
-    html[dir=&quot;rtl&quot;] .search-box .search-ico { right: 14px; }
+    html[dir="ltr"] .search-box .search-ico { left: 14px; }
+    html[dir="rtl"] .search-box .search-ico { right: 14px; }
 
     .search-box input {
       width: 100%;
@@ -612,8 +612,8 @@
       outline: none;
     }
 
-    html[dir=&quot;ltr&quot;] .search-box input { padding-left: 38px; }
-    html[dir=&quot;rtl&quot;] .search-box input { padding-right: 38px; }
+    html[dir="ltr"] .search-box input { padding-left: 38px; }
+    html[dir="rtl"] .search-box input { padding-right: 38px; }
 
     .search-box input:focus {
       border-color: var(--pink-primary);
@@ -667,7 +667,7 @@
     }
 
     .letter-card::before {
-      content: &#39;&#39;;
+      content: '';
       position: absolute;
       top: 0;
       left: 0;
@@ -1007,14 +1007,14 @@
         max-width: 100%;
       }
     }
-  &lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
-  &lt;!-- Floating Aesthetic Elements --&gt;
-  &lt;div class=&quot;floating-scene&quot; aria-hidden=&quot;true&quot;&gt;
-    &lt;div class=&quot;orb orb-1&quot;&gt;&lt;/div&gt;
-    &lt;div class=&quot;orb orb-2&quot;&gt;&lt;/div&gt;
-    &lt;div class=&quot;orb orb-3&quot;&gt;&lt;/div&gt;
+  </style>
+</head>
+<body>
+  <!-- Floating Aesthetic Elements -->
+  <div class="floating-scene" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
 
     <div class="float-item soft-bubble" style="width:28px;height:28px;top:14%;left:7%;--dur:14s;--delay:0s;"></div>
     <div class="float-item soft-bubble" style="width:18px;height:18px;top:72%;left:10%;--dur:11s;--delay:-3s;"></div>
@@ -1069,15 +1069,15 @@
         <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
       </svg>
     </div>
-  &lt;/div&gt;
+  </div>
 
-  &lt;div class=&quot;container&quot;&gt;
-    &lt;!-- Top Bar --&gt;
-    &lt;div class=&quot;top-bar&quot;&gt;
-      &lt;div class=&quot;brand-mini&quot;&gt;
-        &lt;i data-lucide=&quot;shield-check&quot;&gt;&lt;/i&gt;
-        &lt;span data-i18n=&quot;privateBadge&quot;&gt;محفوظ بخصوصية في Google Drive&lt;/span&gt;
-      &lt;/div&gt;
+  <div class="container">
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="brand-mini">
+        <i data-lucide="shield-check"></i>
+        <span data-i18n="privateBadge">محفوظ بخصوصية في Google Drive</span>
+      </div>
 
       <div class="lang-switcher" role="group" aria-label="Language switcher">
         <button type="button" class="lang-btn" data-lang="en">EN</button>
@@ -1229,304 +1229,304 @@
       <i data-lucide="heart" style="color:#ec4899;fill:#ec4899;width:14px;height:14px;"></i>
       <span data-i18n="footerPersonal">لأفكاركِ الجميلة — The Second Mind</span>
     </footer>
-  &lt;/div&gt;
+  </div>
 
-  &lt;!-- Read / Edit Modal --&gt;
-  &lt;div class=&quot;modal-overlay&quot; id=&quot;editModal&quot;&gt;
-    &lt;div class=&quot;modal-card&quot;&gt;
-      &lt;div class=&quot;modal-header&quot;&gt;
-        &lt;div&gt;
-          &lt;h3 class=&quot;modal-title&quot; data-i18n=&quot;editModalTitle&quot;&gt;قراءة وتعديل الفكرة&lt;/h3&gt;
-          &lt;div class=&quot;modal-sub&quot; id=&quot;editModalMeta&quot;&gt;&lt;/div&gt;
-        &lt;/div&gt;
-        &lt;button type=&quot;button&quot; class=&quot;modal-close&quot; id=&quot;closeEditModal&quot;&gt;
-          &lt;i data-lucide=&quot;x&quot;&gt;&lt;/i&gt;
-        &lt;/button&gt;
-      &lt;/div&gt;
-      &lt;form id=&quot;editForm&quot;&gt;
-        &lt;div class=&quot;modal-body&quot; style=&quot;display:flex;flex-direction:column;gap:14px;&quot;&gt;
-          &lt;input type=&quot;hidden&quot; id=&quot;editId&quot; /&gt;
-          &lt;input type=&quot;text&quot; id=&quot;editTitle&quot; class=&quot;form-input&quot; data-i18n-placeholder=&quot;placeholderTitle&quot; placeholder=&quot;عنوان الفكرة&quot; /&gt;
-          &lt;textarea id=&quot;editContent&quot; class=&quot;form-textarea&quot; style=&quot;min-height:160px;&quot; required&gt;&lt;/textarea&gt;
-          &lt;input type=&quot;text&quot; id=&quot;editTags&quot; class=&quot;form-input&quot; data-i18n-placeholder=&quot;placeholderTags&quot; placeholder=&quot;وسوم...&quot; /&gt;
-        &lt;/div&gt;
-        &lt;div class=&quot;confirm-actions&quot;&gt;
-          &lt;button type=&quot;button&quot; class=&quot;btn-cancel&quot; id=&quot;copyEditBtn&quot;&gt;&lt;i data-lucide=&quot;copy&quot;&gt;&lt;/i&gt; &lt;span data-i18n=&quot;btnCopy&quot;&gt;نسخ&lt;/span&gt;&lt;/button&gt;
-          &lt;button type=&quot;button&quot; class=&quot;btn-cancel&quot; id=&quot;cancelEditBtn&quot; data-i18n=&quot;btnCancel&quot;&gt;إلغاء&lt;/button&gt;
-          &lt;button type=&quot;submit&quot; id=&quot;saveEditBtn&quot; class=&quot;btn-primary-sm&quot; data-i18n=&quot;btnSaveChanges&quot;&gt;حفظ التعديلات&lt;/button&gt;
-        &lt;/div&gt;
-      &lt;/form&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
+  <!-- Read / Edit Modal -->
+  <div class="modal-overlay" id="editModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" data-i18n="editModalTitle">قراءة وتعديل الفكرة</h3>
+          <div class="modal-sub" id="editModalMeta"></div>
+        </div>
+        <button type="button" class="modal-close" id="closeEditModal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <form id="editForm">
+        <div class="modal-body" style="display:flex;flex-direction:column;gap:14px;">
+          <input type="hidden" id="editId" />
+          <input type="text" id="editTitle" class="form-input" data-i18n-placeholder="placeholderTitle" placeholder="عنوان الفكرة" />
+          <textarea id="editContent" class="form-textarea" style="min-height:160px;" required></textarea>
+          <input type="text" id="editTags" class="form-input" data-i18n-placeholder="placeholderTags" placeholder="وسوم..." />
+        </div>
+        <div class="confirm-actions">
+          <button type="button" class="btn-cancel" id="copyEditBtn"><i data-lucide="copy"></i> <span data-i18n="btnCopy">نسخ</span></button>
+          <button type="button" class="btn-cancel" id="cancelEditBtn" data-i18n="btnCancel">إلغاء</button>
+          <button type="submit" id="saveEditBtn" class="btn-primary-sm" data-i18n="btnSaveChanges">حفظ التعديلات</button>
+        </div>
+      </form>
+    </div>
+  </div>
 
-  &lt;!-- Random Spark Modal --&gt;
-  &lt;div class=&quot;modal-overlay&quot; id=&quot;sparkModal&quot;&gt;
-    &lt;div class=&quot;modal-card&quot; style=&quot;max-width:500px;&quot;&gt;
-      &lt;div class=&quot;modal-header&quot;&gt;
-        &lt;div&gt;
-          &lt;h3 class=&quot;modal-title&quot; data-i18n=&quot;sparkTitle&quot;&gt;✨ إشراقة ودعاء&lt;/h3&gt;
-          &lt;div class=&quot;modal-sub&quot; id=&quot;sparkMeta&quot;&gt;&lt;/div&gt;
-        &lt;/div&gt;
-        &lt;button type=&quot;button&quot; class=&quot;modal-close&quot; id=&quot;closeSparkModal&quot;&gt;
-          &lt;i data-lucide=&quot;x&quot;&gt;&lt;/i&gt;
-        &lt;/button&gt;
-      &lt;/div&gt;
-      &lt;div class=&quot;modal-body&quot; id=&quot;sparkBody&quot; style=&quot;white-space:pre-line;&quot;&gt;&lt;/div&gt;
-      &lt;div class=&quot;confirm-actions&quot;&gt;
-        &lt;button type=&quot;button&quot; class=&quot;btn-cancel&quot; id=&quot;copySparkBtn&quot;&gt;&lt;i data-lucide=&quot;copy&quot;&gt;&lt;/i&gt; &lt;span data-i18n=&quot;btnCopy&quot;&gt;نسخ&lt;/span&gt;&lt;/button&gt;
-        &lt;button type=&quot;button&quot; class=&quot;btn-primary-sm&quot; id=&quot;anotherSparkBtn&quot;&gt;&lt;i data-lucide=&quot;shuffle&quot;&gt;&lt;/i&gt; &lt;span data-i18n=&quot;btnAnother&quot;&gt;إشراقة أخرى&lt;/span&gt;&lt;/button&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
+  <!-- Random Spark Modal -->
+  <div class="modal-overlay" id="sparkModal">
+    <div class="modal-card" style="max-width:500px;">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" data-i18n="sparkTitle">✨ إشراقة ودعاء</h3>
+          <div class="modal-sub" id="sparkMeta"></div>
+        </div>
+        <button type="button" class="modal-close" id="closeSparkModal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="sparkBody" style="white-space:pre-line;"></div>
+      <div class="confirm-actions">
+        <button type="button" class="btn-cancel" id="copySparkBtn"><i data-lucide="copy"></i> <span data-i18n="btnCopy">نسخ</span></button>
+        <button type="button" class="btn-primary-sm" id="anotherSparkBtn"><i data-lucide="shuffle"></i> <span data-i18n="btnAnother">إشراقة أخرى</span></button>
+      </div>
+    </div>
+  </div>
 
-  &lt;!-- Delete Confirm Modal --&gt;
-  &lt;div class=&quot;modal-overlay&quot; id=&quot;deleteModal&quot;&gt;
-    &lt;div class=&quot;modal-card&quot; style=&quot;max-width:420px;&quot;&gt;
-      &lt;div class=&quot;modal-header&quot;&gt;
-        &lt;div&gt;
-          &lt;h3 class=&quot;modal-title&quot; data-i18n=&quot;deleteTitle&quot;&gt;حذف الفكرة؟&lt;/h3&gt;
-        &lt;/div&gt;
-        &lt;button type=&quot;button&quot; class=&quot;modal-close&quot; id=&quot;closeDeleteModal&quot;&gt;
-          &lt;i data-lucide=&quot;x&quot;&gt;&lt;/i&gt;
-        &lt;/button&gt;
-      &lt;/div&gt;
-      &lt;div class=&quot;modal-body&quot; style=&quot;padding-bottom:18px;&quot; data-i18n=&quot;deleteMessage&quot;&gt;
+  <!-- Delete Confirm Modal -->
+  <div class="modal-overlay" id="deleteModal">
+    <div class="modal-card" style="max-width:420px;">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" data-i18n="deleteTitle">حذف الفكرة؟</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeDeleteModal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="modal-body" style="padding-bottom:18px;" data-i18n="deleteMessage">
         هل أنتِ متأكدة من حذف هذه الفكرة نهائياً من خزنة أفكاركِ؟
-      &lt;/div&gt;
-      &lt;div class=&quot;confirm-actions&quot;&gt;
-        &lt;button type=&quot;button&quot; class=&quot;btn-cancel&quot; id=&quot;cancelDeleteBtn&quot; data-i18n=&quot;btnCancel&quot;&gt;إلغاء&lt;/button&gt;
-        &lt;button type=&quot;button&quot; class=&quot;btn-danger&quot; id=&quot;confirmDeleteBtn&quot; data-i18n=&quot;btnDelete&quot;&gt;حذف&lt;/button&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
+      </div>
+      <div class="confirm-actions">
+        <button type="button" class="btn-cancel" id="cancelDeleteBtn" data-i18n="btnCancel">إلغاء</button>
+        <button type="button" class="btn-danger" id="confirmDeleteBtn" data-i18n="btnDelete">حذف</button>
+      </div>
+    </div>
+  </div>
 
-  &lt;!-- Toast --&gt;
-  &lt;div class=&quot;toast&quot; id=&quot;toast&quot;&gt;
-    &lt;i data-lucide=&quot;check-circle-2&quot; style=&quot;color:#f9a8d4;&quot;&gt;&lt;/i&gt;
-    &lt;span id=&quot;toastText&quot;&gt;&lt;/span&gt;
-  &lt;/div&gt;
+  <!-- Toast -->
+  <div class="toast" id="toast">
+    <i data-lucide="check-circle-2" style="color:#f9a8d4;"></i>
+    <span id="toastText"></span>
+  </div>
 
-  &lt;script&gt;
+  <script>
     (function () {
-      const HAS_APPS_SCRIPT = typeof window.google !== &#39;undefined&#39; &amp;&amp; window.google.script &amp;&amp; window.google.script.run;
-      const STORAGE_IDEAS_KEY = &#39;second_mind_gas_preview_v1&#39;;
-      const STORAGE_LANG_KEY = &#39;second_mind_lang_v1&#39;;
+      const HAS_APPS_SCRIPT = typeof window.google !== 'undefined' && window.google.script && window.google.script.run;
+      const STORAGE_IDEAS_KEY = 'second_mind_gas_preview_v1';
+      const STORAGE_LANG_KEY = 'second_mind_lang_v1';
 
       const translations = {
         ar: {
-          privateBadge: &#39;محفوظ بخصوصية في Google Drive&#39;,
-          heroSubtitle: &#39;مساحتكِ الهادئة لالتقاط الأفكار العشوائية والشرارات الإبداعية قبل أن تتلاشى، وحفظها بلمسة سحرية.&#39;,
-          tabWrite: &#39;تدوين فكرة&#39;,
-          tabVault: &#39;خزنة أفكاري&#39;,
-          btnRandom: &#39;إشراقة ودعاء&#39;,
-          labelTitle: &#39;عنوان الفكرة (اختياري)&#39;,
-          placeholderTitle: &#39;مثال: فكرة مشروع جديد أو خاطرة منتصف الليل...&#39;,
-          labelCategory: &#39;تصنيف الفكرة&#39;,
-          catAll: &#39;الكل&#39;,
-          catPinned: &#39;المثبتة&#39;,
-          catRandom: &#39;عشوائية&#39;,
-          catProject: &#39;مشروع&#39;,
-          catCreative: &#39;محتوى وإبداع&#39;,
-          catStudy: &#39;دراسة وتعلم&#39;,
-          catThought: &#39;خاطرة&#39;,
-          labelContent: &#39;فكرتكِ العشوائية&#39;,
-          placeholderContent: &#39;اكتبي كل ما يخطر ببالكِ بحرية... (Ctrl + Enter للحفظ السريع)&#39;,
-          btnVoice: &#39;إملاء صوتي&#39;,
-          btnListening: &#39;جاري الاستماع...&#39;,
-          privacyNote: &#39;تُحفظ أفكاركِ بخصوصية تامة في Google Drive الخاص بكِ&#39;,
-          labelTags: &#39;وسوم سريعة (افصلي بفاصلة)&#39;,
-          placeholderTags: &#39;مثال: تصميم، يوتيوب، إلهام&#39;,
-          btnPin: &#39;تثبيت&#39;,
-          btnSave: &#39;حفظ في The Second Mind&#39;,
-          btnSaving: &#39;جاري الحفظ...&#39;,
-          vaultHeading: &#39;خزنة أفكاري المحفوظة&#39;,
-          placeholderSearch: &#39;ابحثي في أفكاركِ أو الوسوم...&#39;,
-          loadingText: &#39;جاري تحميل أفكاركِ من Google Drive...&#39;,
-          emptyTitle: &#39;خزنة أفكاركِ بانتظاركِ&#39;,
-          emptySub: &#39;دوّني أول فكرة عشوائية الآن لتبدأ شراراتكِ الإبداعية بالتجمع هنا.&#39;,
-          openEdit: &#39;قراءة وتعديل&#39;,
-          editModalTitle: &#39;قراءة وتعديل الفكرة&#39;,
-          btnCopy: &#39;نسخ&#39;,
-          btnCancel: &#39;إلغاء&#39;,
-          btnSaveChanges: &#39;حفظ التعديلات&#39;,
-          sparkTitle: &#39;✨ إشراقة ودعاء&#39;,
-          btnAnother: &#39;إشراقة أخرى&#39;,
-          deleteTitle: &#39;حذف الفكرة؟&#39;,
-          deleteMessage: &#39;هل أنتِ متأكدة من حذف هذه الفكرة نهائياً من خزنة أفكاركِ؟&#39;,
-          btnDelete: &#39;حذف&#39;,
-          words: &#39;كلمة&#39;,
-          untitled: &#39;فكرة عابرة&#39;,
-          toastSaved: &#39;تم حفظ فكرتكِ في Google Drive بنجاح ✨&#39;,
-          toastUpdated: &#39;تم تحديث الفكرة بنجاح&#39;,
-          toastDeleted: &#39;تم حذف الفكرة&#39;,
-          toastCopied: &#39;تم النسخ إلى الحافظة&#39;,
-          toastError: &#39;حدث خطأ ما، يرجى المحاولة مرة أخرى&#39;,
-          toastVoiceUnsupported: &#39;الإملاء الصوتي غير مدعوم في هذا المتصفح&#39;,
-          footerText: &#39;صُنع بكل&#39;,
-          footerPersonal: &#39;لأفكاركِ الجميلة — The Second Mind&#39;
+          privateBadge: 'محفوظ بخصوصية في Google Drive',
+          heroSubtitle: 'مساحتكِ الهادئة لالتقاط الأفكار العشوائية والشرارات الإبداعية قبل أن تتلاشى، وحفظها بلمسة سحرية.',
+          tabWrite: 'تدوين فكرة',
+          tabVault: 'خزنة أفكاري',
+          btnRandom: 'إشراقة ودعاء',
+          labelTitle: 'عنوان الفكرة (اختياري)',
+          placeholderTitle: 'مثال: فكرة مشروع جديد أو خاطرة منتصف الليل...',
+          labelCategory: 'تصنيف الفكرة',
+          catAll: 'الكل',
+          catPinned: 'المثبتة',
+          catRandom: 'عشوائية',
+          catProject: 'مشروع',
+          catCreative: 'محتوى وإبداع',
+          catStudy: 'دراسة وتعلم',
+          catThought: 'خاطرة',
+          labelContent: 'فكرتكِ العشوائية',
+          placeholderContent: 'اكتبي كل ما يخطر ببالكِ بحرية... (Ctrl + Enter للحفظ السريع)',
+          btnVoice: 'إملاء صوتي',
+          btnListening: 'جاري الاستماع...',
+          privacyNote: 'تُحفظ أفكاركِ بخصوصية تامة في Google Drive الخاص بكِ',
+          labelTags: 'وسوم سريعة (افصلي بفاصلة)',
+          placeholderTags: 'مثال: تصميم، يوتيوب، إلهام',
+          btnPin: 'تثبيت',
+          btnSave: 'حفظ في The Second Mind',
+          btnSaving: 'جاري الحفظ...',
+          vaultHeading: 'خزنة أفكاري المحفوظة',
+          placeholderSearch: 'ابحثي في أفكاركِ أو الوسوم...',
+          loadingText: 'جاري تحميل أفكاركِ من Google Drive...',
+          emptyTitle: 'خزنة أفكاركِ بانتظاركِ',
+          emptySub: 'دوّني أول فكرة عشوائية الآن لتبدأ شراراتكِ الإبداعية بالتجمع هنا.',
+          openEdit: 'قراءة وتعديل',
+          editModalTitle: 'قراءة وتعديل الفكرة',
+          btnCopy: 'نسخ',
+          btnCancel: 'إلغاء',
+          btnSaveChanges: 'حفظ التعديلات',
+          sparkTitle: '✨ إشراقة ودعاء',
+          btnAnother: 'إشراقة أخرى',
+          deleteTitle: 'حذف الفكرة؟',
+          deleteMessage: 'هل أنتِ متأكدة من حذف هذه الفكرة نهائياً من خزنة أفكاركِ؟',
+          btnDelete: 'حذف',
+          words: 'كلمة',
+          untitled: 'فكرة عابرة',
+          toastSaved: 'تم حفظ فكرتكِ في Google Drive بنجاح ✨',
+          toastUpdated: 'تم تحديث الفكرة بنجاح',
+          toastDeleted: 'تم حذف الفكرة',
+          toastCopied: 'تم النسخ إلى الحافظة',
+          toastError: 'حدث خطأ ما، يرجى المحاولة مرة أخرى',
+          toastVoiceUnsupported: 'الإملاء الصوتي غير مدعوم في هذا المتصفح',
+          footerText: 'صُنع بكل',
+          footerPersonal: 'لأفكاركِ الجميلة — The Second Mind'
         },
         en: {
-          privateBadge: &#39;Stored privately in Google Drive&#39;,
-          heroSubtitle: &#39;Your dreamy pink sanctuary to capture random ideas, midnight sparks, and creative thoughts before they fade.&#39;,
-          tabWrite: &#39;Capture Idea&#39;,
-          tabVault: &#39;My Idea Vault&#39;,
-          btnRandom: &#39;Random Spark&#39;,
-          labelTitle: &#39;Idea Title (optional)&#39;,
-          placeholderTitle: &#39;e.g., Midnight project spark or sudden inspiration...&#39;,
-          labelCategory: &#39;Category&#39;,
-          catAll: &#39;All&#39;,
-          catPinned: &#39;Pinned&#39;,
-          catRandom: &#39;Random&#39;,
-          catProject: &#39;Project&#39;,
-          catCreative: &#39;Creative&#39;,
-          catStudy: &#39;Study&#39;,
-          catThought: &#39;Thought&#39;,
-          labelContent: &#39;Your Random Idea&#39;,
-          placeholderContent: &#39;Pour out whatever is on your mind... (Ctrl + Enter for quick save)&#39;,
-          btnVoice: &#39;Voice Note&#39;,
-          btnListening: &#39;Listening...&#39;,
-          privacyNote: &#39;Stored privately in your own Google Drive&#39;,
-          labelTags: &#39;Quick Tags (comma separated)&#39;,
-          placeholderTags: &#39;e.g., design, youtube, inspiration&#39;,
-          btnPin: &#39;Pin&#39;,
-          btnSave: &#39;Save to The Second Mind&#39;,
-          btnSaving: &#39;Saving...&#39;,
-          vaultHeading: &#39;Your Saved Ideas&#39;,
-          placeholderSearch: &#39;Search ideas or tags...&#39;,
-          loadingText: &#39;Loading your ideas from Google Drive...&#39;,
-          emptyTitle: &#39;Your Second Mind is waiting&#39;,
-          emptySub: &#39;Capture your very first random spark and watch your ideas bloom here.&#39;,
-          openEdit: &#39;Read &amp; Edit&#39;,
-          editModalTitle: &#39;Read &amp; Edit Idea&#39;,
-          btnCopy: &#39;Copy&#39;,
-          btnCancel: &#39;Cancel&#39;,
-          btnSaveChanges: &#39;Save Changes&#39;,
-          sparkTitle: &#39;✨ Arabic Spark &amp; Du’a&#39;,
-          btnAnother: &#39;Another Spark&#39;,
-          deleteTitle: &#39;Delete Idea?&#39;,
-          deleteMessage: &#39;Are you sure you want to permanently remove this idea from your vault?&#39;,
-          btnDelete: &#39;Delete&#39;,
-          words: &#39;words&#39;,
-          untitled: &#39;Untitled Spark&#39;,
-          toastSaved: &#39;Idea saved privately to Google Drive ✨&#39;,
-          toastUpdated: &#39;Idea updated successfully&#39;,
-          toastDeleted: &#39;Idea removed from your vault&#39;,
-          toastCopied: &#39;Copied to clipboard&#39;,
-          toastError: &#39;Something went wrong. Please try again.&#39;,
-          toastVoiceUnsupported: &#39;Voice dictation is not supported in this browser&#39;,
-          footerText: &#39;Crafted with&#39;,
-          footerPersonal: &#39;for every spark — The Second Mind&#39;
+          privateBadge: 'Stored privately in Google Drive',
+          heroSubtitle: 'Your dreamy pink sanctuary to capture random ideas, midnight sparks, and creative thoughts before they fade.',
+          tabWrite: 'Capture Idea',
+          tabVault: 'My Idea Vault',
+          btnRandom: 'Random Spark',
+          labelTitle: 'Idea Title (optional)',
+          placeholderTitle: 'e.g., Midnight project spark or sudden inspiration...',
+          labelCategory: 'Category',
+          catAll: 'All',
+          catPinned: 'Pinned',
+          catRandom: 'Random',
+          catProject: 'Project',
+          catCreative: 'Creative',
+          catStudy: 'Study',
+          catThought: 'Thought',
+          labelContent: 'Your Random Idea',
+          placeholderContent: 'Pour out whatever is on your mind... (Ctrl + Enter for quick save)',
+          btnVoice: 'Voice Note',
+          btnListening: 'Listening...',
+          privacyNote: 'Stored privately in your own Google Drive',
+          labelTags: 'Quick Tags (comma separated)',
+          placeholderTags: 'e.g., design, youtube, inspiration',
+          btnPin: 'Pin',
+          btnSave: 'Save to The Second Mind',
+          btnSaving: 'Saving...',
+          vaultHeading: 'Your Saved Ideas',
+          placeholderSearch: 'Search ideas or tags...',
+          loadingText: 'Loading your ideas from Google Drive...',
+          emptyTitle: 'Your Second Mind is waiting',
+          emptySub: 'Capture your very first random spark and watch your ideas bloom here.',
+          openEdit: 'Read & Edit',
+          editModalTitle: 'Read & Edit Idea',
+          btnCopy: 'Copy',
+          btnCancel: 'Cancel',
+          btnSaveChanges: 'Save Changes',
+          sparkTitle: '✨ Arabic Spark & Du’a',
+          btnAnother: 'Another Spark',
+          deleteTitle: 'Delete Idea?',
+          deleteMessage: 'Are you sure you want to permanently remove this idea from your vault?',
+          btnDelete: 'Delete',
+          words: 'words',
+          untitled: 'Untitled Spark',
+          toastSaved: 'Idea saved privately to Google Drive ✨',
+          toastUpdated: 'Idea updated successfully',
+          toastDeleted: 'Idea removed from your vault',
+          toastCopied: 'Copied to clipboard',
+          toastError: 'Something went wrong. Please try again.',
+          toastVoiceUnsupported: 'Voice dictation is not supported in this browser',
+          footerText: 'Crafted with',
+          footerPersonal: 'for every spark — The Second Mind'
         },
         fr: {
-          privateBadge: &#39;Enregistré en privé sur Google Drive&#39;,
-          heroSubtitle: &#39;Ton sanctuaire rose pour capturer tes idées aléatoires et étincelles créatives avant qu’elles ne s’envolent.&#39;,
-          tabWrite: &#39;Capturer une idée&#39;,
-          tabVault: &#39;Mon Coffre&#39;,
-          btnRandom: &#39;Étincelle&#39;,
-          labelTitle: &#39;Titre (optionnel)&#39;,
-          placeholderTitle: &#39;ex. Idée de projet ou pensée de minuit...&#39;,
-          labelCategory: &#39;Catégorie&#39;,
-          catAll: &#39;Tout&#39;,
-          catPinned: &#39;Épinglées&#39;,
-          catRandom: &#39;Aléatoire&#39;,
-          catProject: &#39;Projet&#39;,
-          catCreative: &#39;Créatif&#39;,
-          catStudy: &#39;Études&#39;,
-          catThought: &#39;Pensée&#39;,
-          labelContent: &#39;Ton Idée&#39;,
-          placeholderContent: &#39;Écris librement ce qui te passe par la tête... (Ctrl + Entrée)&#39;,
-          btnVoice: &#39;Dictée vocale&#39;,
-          btnListening: &#39;Écoute...&#39;,
-          privacyNote: &#39;Enregistré en privé dans ton propre Google Drive&#39;,
-          labelTags: &#39;Tags rapides (séparés par des virgules)&#39;,
-          placeholderTags: &#39;ex. design, youtube, inspiration&#39;,
-          btnPin: &#39;Épingler&#39;,
-          btnSave: &#39;Enregistrer dans The Second Mind&#39;,
-          btnSaving: &#39;Enregistrement...&#39;,
-          vaultHeading: &#39;Tes Idées Enregistrées&#39;,
-          placeholderSearch: &#39;Rechercher une idée ou un tag...&#39;,
-          loadingText: &#39;Chargement de tes idées depuis Google Drive...&#39;,
-          emptyTitle: &#39;Ton coffre à idées t’attend&#39;,
-          emptySub: &#39;Note ta première étincelle et laisse tes idées éclore ici.&#39;,
-          openEdit: &#39;Lire &amp; Modifier&#39;,
-          editModalTitle: &#39;Lire &amp; Modifier&#39;,
-          btnCopy: &#39;Copier&#39;,
-          btnCancel: &#39;Annuler&#39;,
-          btnSaveChanges: &#39;Enregistrer&#39;,
-          sparkTitle: &#39;✨ Pensée &amp; Doua&#39;,
-          btnAnother: &#39;Autre idée&#39;,
-          deleteTitle: &#39;Supprimer l’idée ?&#39;,
-          deleteMessage: &#39;Es-tu sûre de vouloir supprimer définitivement cette idée ?&#39;,
-          btnDelete: &#39;Supprimer&#39;,
-          words: &#39;mots&#39;,
-          untitled: &#39;Étincelle sans titre&#39;,
-          toastSaved: &#39;Idée enregistrée sur Google Drive ✨&#39;,
-          toastUpdated: &#39;Idée mise à jour&#39;,
-          toastDeleted: &#39;Idée supprimée&#39;,
-          toastCopied: &#39;Copié dans le presse-papiers&#39;,
-          toastError: &#39;Une erreur est survenue. Réessaie.&#39;,
-          toastVoiceUnsupported: &#39;Dictée vocale non prise en charge ici&#39;,
-          footerText: &#39;Créé avec&#39;,
-          footerPersonal: &#39;pour tes idées — The Second Mind&#39;
+          privateBadge: 'Enregistré en privé sur Google Drive',
+          heroSubtitle: 'Ton sanctuaire rose pour capturer tes idées aléatoires et étincelles créatives avant qu’elles ne s’envolent.',
+          tabWrite: 'Capturer une idée',
+          tabVault: 'Mon Coffre',
+          btnRandom: 'Étincelle',
+          labelTitle: 'Titre (optionnel)',
+          placeholderTitle: 'ex. Idée de projet ou pensée de minuit...',
+          labelCategory: 'Catégorie',
+          catAll: 'Tout',
+          catPinned: 'Épinglées',
+          catRandom: 'Aléatoire',
+          catProject: 'Projet',
+          catCreative: 'Créatif',
+          catStudy: 'Études',
+          catThought: 'Pensée',
+          labelContent: 'Ton Idée',
+          placeholderContent: 'Écris librement ce qui te passe par la tête... (Ctrl + Entrée)',
+          btnVoice: 'Dictée vocale',
+          btnListening: 'Écoute...',
+          privacyNote: 'Enregistré en privé dans ton propre Google Drive',
+          labelTags: 'Tags rapides (séparés par des virgules)',
+          placeholderTags: 'ex. design, youtube, inspiration',
+          btnPin: 'Épingler',
+          btnSave: 'Enregistrer dans The Second Mind',
+          btnSaving: 'Enregistrement...',
+          vaultHeading: 'Tes Idées Enregistrées',
+          placeholderSearch: 'Rechercher une idée ou un tag...',
+          loadingText: 'Chargement de tes idées depuis Google Drive...',
+          emptyTitle: 'Ton coffre à idées t’attend',
+          emptySub: 'Note ta première étincelle et laisse tes idées éclore ici.',
+          openEdit: 'Lire & Modifier',
+          editModalTitle: 'Lire & Modifier',
+          btnCopy: 'Copier',
+          btnCancel: 'Annuler',
+          btnSaveChanges: 'Enregistrer',
+          sparkTitle: '✨ Pensée & Doua',
+          btnAnother: 'Autre idée',
+          deleteTitle: 'Supprimer l’idée ?',
+          deleteMessage: 'Es-tu sûre de vouloir supprimer définitivement cette idée ?',
+          btnDelete: 'Supprimer',
+          words: 'mots',
+          untitled: 'Étincelle sans titre',
+          toastSaved: 'Idée enregistrée sur Google Drive ✨',
+          toastUpdated: 'Idée mise à jour',
+          toastDeleted: 'Idée supprimée',
+          toastCopied: 'Copié dans le presse-papiers',
+          toastError: 'Une erreur est survenue. Réessaie.',
+          toastVoiceUnsupported: 'Dictée vocale non prise en charge ici',
+          footerText: 'Créé avec',
+          footerPersonal: 'pour tes idées — The Second Mind'
         }
       };
 
       const CATEGORY_META = {
-        random: { icon: &#39;zap&#39;, key: &#39;catRandom&#39; },
-        project: { icon: &#39;rocket&#39;, key: &#39;catProject&#39; },
-        creative: { icon: &#39;palette&#39;, key: &#39;catCreative&#39; },
-        study: { icon: &#39;book-open&#39;, key: &#39;catStudy&#39; },
-        thought: { icon: &#39;feather&#39;, key: &#39;catThought&#39; }
+        random: { icon: 'zap', key: 'catRandom' },
+        project: { icon: 'rocket', key: 'catProject' },
+        creative: { icon: 'palette', key: 'catCreative' },
+        study: { icon: 'book-open', key: 'catStudy' },
+        thought: { icon: 'feather', key: 'catThought' }
       };
 
       const SEED_IDEAS = [
         {
-          id: &#39;seed-1&#39;,
-          title: &#39;سلسلة فيديوهات بصرية هادئة&#39;,
-          content: &#39;فكرة لمقاطع قصيرة بألوان الباستيل تشرح عادة يومية صغيرة في أقل من دقيقة مع موسيقى هادئة.&#39;,
-          category: &#39;creative&#39;,
-          tags: [&#39;محتوى&#39;, &#39;إبداع&#39;],
+          id: 'seed-1',
+          title: 'سلسلة فيديوهات بصرية هادئة',
+          content: 'فكرة لمقاطع قصيرة بألوان الباستيل تشرح عادة يومية صغيرة في أقل من دقيقة مع موسيقى هادئة.',
+          category: 'creative',
+          tags: ['محتوى', 'إبداع'],
           pinned: true,
           created_at: new Date(Date.now() - 1000 * 60 * 50).toISOString()
         },
         {
-          id: &#39;seed-2&#39;,
-          title: &#39;شرارة منتصف الليل&#39;,
-          content: &#39;أجمل الأفكار تأتي فجأة أثناء المشي أو قبل النوم، لذا وجود مكان وردي مريح لالتقاطها فوراً يصنع فرقاً كبيراً.&#39;,
-          category: &#39;random&#39;,
-          tags: [&#39;إلهام&#39;, &#39;تنظيم&#39;],
+          id: 'seed-2',
+          title: 'شرارة منتصف الليل',
+          content: 'أجمل الأفكار تأتي فجأة أثناء المشي أو قبل النوم، لذا وجود مكان وردي مريح لالتقاطها فوراً يصنع فرقاً كبيراً.',
+          category: 'random',
+          tags: ['إلهام', 'تنظيم'],
           pinned: false,
           created_at: new Date(Date.now() - 1000 * 60 * 60 * 6).toISOString()
         }
       ];
 
-      let currentLang = &#39;ar&#39;;
-      let selectedCategory = &#39;random&#39;;
+      let currentLang = 'ar';
+      let selectedCategory = 'random';
       let composerPinned = false;
-      let activeFilter = &#39;all&#39;;
+      let activeFilter = 'all';
       let activeTagFilter = null;
-      let searchQuery = &#39;&#39;;
+      let searchQuery = '';
       let ideas = [];
       let isLoading = HAS_APPS_SCRIPT;
       let pendingDeleteId = null;
       let currentSparkId = null;
 
       function refreshIcons() {
-        if (window.lucide &amp;&amp; typeof window.lucide.createIcons === &#39;function&#39;) {
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
           window.lucide.createIcons();
         }
       }
 
       function t(key) {
-        return (translations[currentLang] &amp;&amp; translations[currentLang][key]) || translations.en[key] || key;
+        return (translations[currentLang] && translations[currentLang][key]) || translations.en[key] || key;
       }
 
       function escapeHtml(str) {
-        return String(str || &#39;&#39;)
-          .replace(/&amp;/g, &#39;&amp;amp;&#39;)
-          .replace(/&lt;/g, &#39;&amp;lt;&#39;)
-          .replace(/&gt;/g, &#39;&amp;gt;&#39;)
-          .replace(/&quot;/g, &#39;&amp;quot;&#39;);
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
       }
 
       function parseTags(raw) {
@@ -1535,7 +1535,7 @@
           new Set(
             raw
               .split(/[,،#\s]+/)
-              .map(s =&gt; s.trim())
+              .map(s => s.trim())
               .filter(Boolean)
               .slice(0, 8)
           )
@@ -1545,18 +1545,18 @@
       function formatDate(iso) {
         try {
           const d = new Date(iso);
-          const loc = currentLang === &#39;ar&#39; ? &#39;ar-EG&#39; : currentLang === &#39;fr&#39; ? &#39;fr-FR&#39; : &#39;en-US&#39;;
-          return new Intl.DateTimeFormat(loc, { day: &#39;numeric&#39;, month: &#39;short&#39;, hour: &#39;2-digit&#39;, minute: &#39;2-digit&#39; }).format(d);
+          const loc = currentLang === 'ar' ? 'ar-EG' : currentLang === 'fr' ? 'fr-FR' : 'en-US';
+          return new Intl.DateTimeFormat(loc, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }).format(d);
         } catch (e) {
-          return String(iso || &#39;&#39;);
+          return String(iso || '');
         }
       }
 
       function copyText(text) {
-        if (navigator.clipboard &amp;&amp; navigator.clipboard.writeText) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(
-            () =&gt; showToast(t(&#39;toastCopied&#39;)),
-            () =&gt; fallbackCopy(text)
+            () => showToast(t('toastCopied')),
+            () => fallbackCopy(text)
           );
         } else {
           fallbackCopy(text);
@@ -1564,26 +1564,26 @@
       }
 
       function fallbackCopy(text) {
-        const ta = document.createElement(&#39;textarea&#39;);
+        const ta = document.createElement('textarea');
         ta.value = text;
-        ta.style.position = &#39;fixed&#39;;
-        ta.style.opacity = &#39;0&#39;;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
         document.body.appendChild(ta);
         ta.select();
         try {
-          document.execCommand(&#39;copy&#39;);
-          showToast(t(&#39;toastCopied&#39;));
+          document.execCommand('copy');
+          showToast(t('toastCopied'));
         } catch (e) {}
         document.body.removeChild(ta);
       }
 
       let toastTimer;
       function showToast(msg) {
-        const toast = document.getElementById(&#39;toast&#39;);
-        document.getElementById(&#39;toastText&#39;).textContent = msg;
-        toast.classList.add(&#39;show&#39;);
+        const toast = document.getElementById('toast');
+        document.getElementById('toastText').textContent = msg;
+        toast.classList.add('show');
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(() =&gt; toast.classList.remove(&#39;show&#39;), 3400);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 3400);
       }
 
       // ============================================================
@@ -1597,7 +1597,7 @@
             if (Array.isArray(parsed)) return parsed;
           }
         } catch (e) {}
-        return SEED_IDEAS.map(i =&gt; ({ ...i, tags: [...i.tags] }));
+        return SEED_IDEAS.map(i => ({ ...i, tags: [...i.tags] }));
       }
 
       function savePreviewIdeas() {
@@ -1607,11 +1607,11 @@
       }
 
       function runServer(fnName, arg) {
-        return new Promise((resolve, reject) =&gt; {
+        return new Promise((resolve, reject) => {
           const runner = window.google.script.run
             .withSuccessHandler(resolve)
             .withFailureHandler(reject);
-          if (typeof arg === &#39;undefined&#39;) runner[fnName]();
+          if (typeof arg === 'undefined') runner[fnName]();
           else runner[fnName](arg);
         });
       }
@@ -1621,10 +1621,10 @@
           isLoading = true;
           renderVault();
           try {
-            const res = await runServer(&#39;getInitialData&#39;);
-            ideas = (res &amp;&amp; Array.isArray(res.ideas)) ? res.ideas : [];
+            const res = await runServer('getInitialData');
+            ideas = (res && Array.isArray(res.ideas)) ? res.ideas : [];
           } catch (err) {
-            showToast(t(&#39;toastError&#39;));
+            showToast(t('toastError'));
           } finally {
             isLoading = false;
             renderVault();
@@ -1638,12 +1638,12 @@
 
       async function createIdea(payload) {
         if (HAS_APPS_SCRIPT) {
-          const res = await runServer(&#39;saveIdea&#39;, payload);
-          ideas = (res &amp;&amp; Array.isArray(res.ideas)) ? res.ideas : ideas;
+          const res = await runServer('saveIdea', payload);
+          ideas = (res && Array.isArray(res.ideas)) ? res.ideas : ideas;
         } else {
           ideas.unshift({
             ...payload,
-            id: &#39;local-&#39; + Date.now() + &#39;-&#39; + Math.random().toString(36).slice(2, 6),
+            id: 'local-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
             created_at: new Date().toISOString()
           });
           savePreviewIdeas();
@@ -1652,10 +1652,10 @@
 
       async function editIdea(payload) {
         if (HAS_APPS_SCRIPT) {
-          const res = await runServer(&#39;updateIdea&#39;, payload);
-          ideas = (res &amp;&amp; Array.isArray(res.ideas)) ? res.ideas : ideas;
+          const res = await runServer('updateIdea', payload);
+          ideas = (res && Array.isArray(res.ideas)) ? res.ideas : ideas;
         } else {
-          const idx = ideas.findIndex(i =&gt; i.id === payload.id);
+          const idx = ideas.findIndex(i => i.id === payload.id);
           if (idx !== -1) {
             ideas[idx] = { ...ideas[idx], ...payload };
             savePreviewIdeas();
@@ -1665,10 +1665,10 @@
 
       async function removeIdea(id) {
         if (HAS_APPS_SCRIPT) {
-          const res = await runServer(&#39;deleteIdea&#39;, id);
-          ideas = (res &amp;&amp; Array.isArray(res.ideas)) ? res.ideas : ideas;
+          const res = await runServer('deleteIdea', id);
+          ideas = (res && Array.isArray(res.ideas)) ? res.ideas : ideas;
         } else {
-          ideas = ideas.filter(i =&gt; i.id !== id);
+          ideas = ideas.filter(i => i.id !== id);
           savePreviewIdeas();
         }
       }
@@ -1679,20 +1679,20 @@
       function setLanguage(lang) {
         currentLang = lang;
         document.documentElement.lang = lang;
-        document.documentElement.dir = lang === &#39;ar&#39; ? &#39;rtl&#39; : &#39;ltr&#39;;
+        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
 
-        document.querySelectorAll(&#39;.lang-btn&#39;).forEach(btn =&gt; {
-          btn.classList.toggle(&#39;active&#39;, btn.dataset.lang === lang);
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.lang === lang);
         });
 
-        document.querySelectorAll(&#39;[data-i18n]&#39;).forEach(el =&gt; {
-          const key = el.getAttribute(&#39;data-i18n&#39;);
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
           el.textContent = t(key);
         });
 
-        document.querySelectorAll(&#39;[data-i18n-placeholder]&#39;).forEach(el =&gt; {
-          const key = el.getAttribute(&#39;data-i18n-placeholder&#39;);
-          el.setAttribute(&#39;placeholder&#39;, t(key));
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+          const key = el.getAttribute('data-i18n-placeholder');
+          el.setAttribute('placeholder', t(key));
         });
 
         updateWordCount();
@@ -1706,54 +1706,54 @@
       }
 
       function switchTab(tab) {
-        document.getElementById(&#39;tabWrite&#39;).classList.toggle(&#39;active&#39;, tab === &#39;write&#39;);
-        document.getElementById(&#39;tabVault&#39;).classList.toggle(&#39;active&#39;, tab === &#39;vault&#39;);
-        document.getElementById(&#39;viewWrite&#39;).classList.toggle(&#39;active&#39;, tab === &#39;write&#39;);
-        document.getElementById(&#39;viewVault&#39;).classList.toggle(&#39;active&#39;, tab === &#39;vault&#39;);
+        document.getElementById('tabWrite').classList.toggle('active', tab === 'write');
+        document.getElementById('tabVault').classList.toggle('active', tab === 'vault');
+        document.getElementById('viewWrite').classList.toggle('active', tab === 'write');
+        document.getElementById('viewVault').classList.toggle('active', tab === 'vault');
       }
 
       function updateWordCount() {
-        const text = document.getElementById(&#39;contentInput&#39;).value.trim();
+        const text = document.getElementById('contentInput').value.trim();
         const count = text ? text.split(/\s+/).length : 0;
-        document.getElementById(&#39;wordCountText&#39;).textContent = `${count} ${t(&#39;words&#39;)}`;
+        document.getElementById('wordCountText').textContent = `${count} ${t('words')}`;
       }
 
       function renderFilterPills() {
-        const container = document.getElementById(&#39;filterPills&#39;);
+        const container = document.getElementById('filterPills');
         const items = [
-          { id: &#39;all&#39;, label: t(&#39;catAll&#39;) },
-          { id: &#39;pinned&#39;, label: &#39;📌 &#39; + t(&#39;catPinned&#39;) },
-          { id: &#39;random&#39;, label: t(&#39;catRandom&#39;) },
-          { id: &#39;project&#39;, label: t(&#39;catProject&#39;) },
-          { id: &#39;creative&#39;, label: t(&#39;catCreative&#39;) },
-          { id: &#39;study&#39;, label: t(&#39;catStudy&#39;) },
-          { id: &#39;thought&#39;, label: t(&#39;catThought&#39;) }
+          { id: 'all', label: t('catAll') },
+          { id: 'pinned', label: '📌 ' + t('catPinned') },
+          { id: 'random', label: t('catRandom') },
+          { id: 'project', label: t('catProject') },
+          { id: 'creative', label: t('catCreative') },
+          { id: 'study', label: t('catStudy') },
+          { id: 'thought', label: t('catThought') }
         ];
 
         container.innerHTML =
           items
             .map(
-              item =&gt; `
-            &lt;button type=&quot;button&quot; class=&quot;filter-pill ${activeFilter === item.id ? &#39;active&#39; : &#39;&#39;}&quot; data-filter=&quot;${item.id}&quot;&gt;
+              item => `
+            <button type="button" class="filter-pill ${activeFilter === item.id ? 'active' : ''}" data-filter="${item.id}">
               ${escapeHtml(item.label)}
-            &lt;/button&gt;`
+            </button>`
             )
-            .join(&#39;&#39;) +
+            .join('') +
           (activeTagFilter
-            ? `&lt;button type=&quot;button&quot; class=&quot;filter-pill active&quot; id=&quot;clearTagFilterBtn&quot;&gt;#${escapeHtml(activeTagFilter)} ✕&lt;/button&gt;`
-            : &#39;&#39;);
+            ? `<button type="button" class="filter-pill active" id="clearTagFilterBtn">#${escapeHtml(activeTagFilter)} ✕</button>`
+            : '');
 
-        container.querySelectorAll(&#39;button[data-filter]&#39;).forEach(btn =&gt; {
-          btn.addEventListener(&#39;click&#39;, () =&gt; {
+        container.querySelectorAll('button[data-filter]').forEach(btn => {
+          btn.addEventListener('click', () => {
             activeFilter = btn.dataset.filter;
             renderFilterPills();
             renderVault();
           });
         });
 
-        const clearTagBtn = document.getElementById(&#39;clearTagFilterBtn&#39;);
+        const clearTagBtn = document.getElementById('clearTagFilterBtn');
         if (clearTagBtn) {
-          clearTagBtn.addEventListener(&#39;click&#39;, () =&gt; {
+          clearTagBtn.addEventListener('click', () => {
             activeTagFilter = null;
             renderFilterPills();
             renderVault();
@@ -1764,32 +1764,32 @@
       function getFilteredIdeas() {
         const q = searchQuery.trim().toLowerCase();
         return [...ideas]
-          .filter(item =&gt; {
-            if (activeFilter === &#39;pinned&#39; &amp;&amp; !item.pinned) return false;
-            if (activeFilter !== &#39;all&#39; &amp;&amp; activeFilter !== &#39;pinned&#39; &amp;&amp; item.category !== activeFilter) return false;
-            if (activeTagFilter &amp;&amp; !(item.tags || []).includes(activeTagFilter)) return false;
+          .filter(item => {
+            if (activeFilter === 'pinned' && !item.pinned) return false;
+            if (activeFilter !== 'all' && activeFilter !== 'pinned' && item.category !== activeFilter) return false;
+            if (activeTagFilter && !(item.tags || []).includes(activeTagFilter)) return false;
             if (q) {
-              const hay = `${item.title || &#39;&#39;} ${item.content || &#39;&#39;} ${(item.tags || []).join(&#39; &#39;)}`.toLowerCase();
+              const hay = `${item.title || ''} ${item.content || ''} ${(item.tags || []).join(' ')}`.toLowerCase();
               if (!hay.includes(q)) return false;
             }
             return true;
           })
-          .sort((a, b) =&gt; {
+          .sort((a, b) => {
             if (Boolean(a.pinned) !== Boolean(b.pinned)) return a.pinned ? -1 : 1;
             return new Date(b.created_at) - new Date(a.created_at);
           });
       }
 
       function renderVault() {
-        const container = document.getElementById(&#39;ideasContainer&#39;);
-        document.getElementById(&#39;ideaCount&#39;).textContent = ideas.length;
+        const container = document.getElementById('ideasContainer');
+        document.getElementById('ideaCount').textContent = ideas.length;
 
         if (isLoading) {
           container.innerHTML = `
-            &lt;div class=&quot;empty-state&quot;&gt;
-              &lt;i data-lucide=&quot;loader-2&quot; style=&quot;width:36px;height:36px;color:#ec4899;margin:0 auto;&quot;&gt;&lt;/i&gt;
-              &lt;p style=&quot;margin-top:10px;&quot;&gt;${escapeHtml(t(&#39;loadingText&#39;))}&lt;/p&gt;
-            &lt;/div&gt;`;
+            <div class="empty-state">
+              <i data-lucide="loader-2" style="width:36px;height:36px;color:#ec4899;margin:0 auto;"></i>
+              <p style="margin-top:10px;">${escapeHtml(t('loadingText'))}</p>
+            </div>`;
           refreshIcons();
           return;
         }
@@ -1797,61 +1797,61 @@
         const list = getFilteredIdeas();
         if (!list.length) {
           container.innerHTML = `
-            &lt;div class=&quot;empty-state&quot;&gt;
-              &lt;i data-lucide=&quot;sparkles&quot; style=&quot;width:40px;height:40px;color:#f472b6;margin:0 auto;&quot;&gt;&lt;/i&gt;
-              &lt;h3&gt;${escapeHtml(t(&#39;emptyTitle&#39;))}&lt;/h3&gt;
-              &lt;p&gt;${escapeHtml(t(&#39;emptySub&#39;))}&lt;/p&gt;
-            &lt;/div&gt;`;
+            <div class="empty-state">
+              <i data-lucide="sparkles" style="width:40px;height:40px;color:#f472b6;margin:0 auto;"></i>
+              <h3>${escapeHtml(t('emptyTitle'))}</h3>
+              <p>${escapeHtml(t('emptySub'))}</p>
+            </div>`;
           refreshIcons();
           return;
         }
 
-        container.innerHTML = `&lt;div class=&quot;letters-grid&quot;&gt;${list
-          .map(idea =&gt; {
+        container.innerHTML = `<div class="letters-grid">${list
+          .map(idea => {
             const meta = CATEGORY_META[idea.category] || CATEGORY_META.random;
             const tagsHtml = (idea.tags || [])
               .map(
-                tag =&gt;
-                  `&lt;button type=&quot;button&quot; class=&quot;tag-chip&quot; data-action=&quot;tag&quot; data-tag=&quot;${escapeHtml(tag)}&quot;&gt;#${escapeHtml(tag)}&lt;/button&gt;`
+                tag =>
+                  `<button type="button" class="tag-chip" data-action="tag" data-tag="${escapeHtml(tag)}">#${escapeHtml(tag)}</button>`
               )
-              .join(&#39;&#39;);
+              .join('');
 
             return `
-              &lt;article class=&quot;letter-card ${idea.pinned ? &#39;pinned&#39; : &#39;&#39;}&quot; data-id=&quot;${escapeHtml(idea.id)}&quot;&gt;
-                &lt;div style=&quot;display:flex;flex-direction:column;gap:10px;&quot;&gt;
-                  &lt;div class=&quot;card-top&quot;&gt;
-                    &lt;span class=&quot;status-pill&quot;&gt;&lt;i data-lucide=&quot;${meta.icon}&quot;&gt;&lt;/i&gt; ${escapeHtml(t(meta.key))}&lt;/span&gt;
-                    &lt;div class=&quot;card-icon-actions&quot;&gt;
-                      &lt;button type=&quot;button&quot; class=&quot;mini-icon-btn ${idea.pinned ? &#39;pinned-active&#39; : &#39;&#39;}&quot; data-action=&quot;pin&quot; title=&quot;${escapeHtml(t(&#39;btnPin&#39;))}&quot;&gt;
-                        &lt;i data-lucide=&quot;pin&quot;&gt;&lt;/i&gt;
-                      &lt;/button&gt;
-                      &lt;button type=&quot;button&quot; class=&quot;mini-icon-btn&quot; data-action=&quot;copy&quot; title=&quot;${escapeHtml(t(&#39;btnCopy&#39;))}&quot;&gt;
-                        &lt;i data-lucide=&quot;copy&quot;&gt;&lt;/i&gt;
-                      &lt;/button&gt;
-                      &lt;button type=&quot;button&quot; class=&quot;mini-icon-btn danger&quot; data-action=&quot;delete&quot; title=&quot;${escapeHtml(t(&#39;btnDelete&#39;))}&quot;&gt;
-                        &lt;i data-lucide=&quot;trash-2&quot;&gt;&lt;/i&gt;
-                      &lt;/button&gt;
-                    &lt;/div&gt;
-                  &lt;/div&gt;
+              <article class="letter-card ${idea.pinned ? 'pinned' : ''}" data-id="${escapeHtml(idea.id)}">
+                <div style="display:flex;flex-direction:column;gap:10px;">
+                  <div class="card-top">
+                    <span class="status-pill"><i data-lucide="${meta.icon}"></i> ${escapeHtml(t(meta.key))}</span>
+                    <div class="card-icon-actions">
+                      <button type="button" class="mini-icon-btn ${idea.pinned ? 'pinned-active' : ''}" data-action="pin" title="${escapeHtml(t('btnPin'))}">
+                        <i data-lucide="pin"></i>
+                      </button>
+                      <button type="button" class="mini-icon-btn" data-action="copy" title="${escapeHtml(t('btnCopy'))}">
+                        <i data-lucide="copy"></i>
+                      </button>
+                      <button type="button" class="mini-icon-btn danger" data-action="delete" title="${escapeHtml(t('btnDelete'))}">
+                        <i data-lucide="trash-2"></i>
+                      </button>
+                    </div>
+                  </div>
 
-                  &lt;h3 class=&quot;letter-subject&quot;&gt;${escapeHtml(idea.title || t(&#39;untitled&#39;))}&lt;/h3&gt;
-                  &lt;p class=&quot;idea-excerpt&quot;&gt;${escapeHtml(idea.content)}&lt;/p&gt;
-                  ${tagsHtml ? `&lt;div class=&quot;tag-row&quot;&gt;${tagsHtml}&lt;/div&gt;` : &#39;&#39;}
-                &lt;/div&gt;
+                  <h3 class="letter-subject">${escapeHtml(idea.title || t('untitled'))}</h3>
+                  <p class="idea-excerpt">${escapeHtml(idea.content)}</p>
+                  ${tagsHtml ? `<div class="tag-row">${tagsHtml}</div>` : ''}
+                </div>
 
-                &lt;div style=&quot;display:flex;flex-direction:column;gap:10px;&quot;&gt;
-                  &lt;div class=&quot;card-footer-meta&quot;&gt;
-                    &lt;span&gt;&lt;i data-lucide=&quot;clock&quot; style=&quot;width:13px;height:13px;&quot;&gt;&lt;/i&gt; ${escapeHtml(formatDate(idea.created_at))}&lt;/span&gt;
-                  &lt;/div&gt;
-                  &lt;button type=&quot;button&quot; class=&quot;card-action-btn&quot; data-action=&quot;edit&quot;&gt;
-                    &lt;i data-lucide=&quot;book-open&quot;&gt;&lt;/i&gt;
-                    &lt;span&gt;${escapeHtml(t(&#39;openEdit&#39;))}&lt;/span&gt;
-                  &lt;/button&gt;
-                &lt;/div&gt;
-              &lt;/article&gt;
+                <div style="display:flex;flex-direction:column;gap:10px;">
+                  <div class="card-footer-meta">
+                    <span><i data-lucide="clock" style="width:13px;height:13px;"></i> ${escapeHtml(formatDate(idea.created_at))}</span>
+                  </div>
+                  <button type="button" class="card-action-btn" data-action="edit">
+                    <i data-lucide="book-open"></i>
+                    <span>${escapeHtml(t('openEdit'))}</span>
+                  </button>
+                </div>
+              </article>
             `;
           })
-          .join(&#39;&#39;)}&lt;/div&gt;`;
+          .join('')}</div>`;
         refreshIcons();
       }
 
@@ -1860,114 +1860,114 @@
       // ============================================================
       async function handleFormSubmit(e) {
         e.preventDefault();
-        const contentEl = document.getElementById(&#39;contentInput&#39;);
+        const contentEl = document.getElementById('contentInput');
         const content = contentEl.value.trim();
         if (!content) return;
 
-        const btn = document.getElementById(&#39;submitBtn&#39;);
+        const btn = document.getElementById('submitBtn');
         btn.disabled = true;
-        btn.innerHTML = `&lt;i data-lucide=&quot;loader-2&quot;&gt;&lt;/i&gt; &lt;span&gt;${escapeHtml(t(&#39;btnSaving&#39;))}&lt;/span&gt;`;
+        btn.innerHTML = `<i data-lucide="loader-2"></i> <span>${escapeHtml(t('btnSaving'))}</span>`;
         refreshIcons();
 
         const payload = {
-          title: document.getElementById(&#39;titleInput&#39;).value.trim(),
+          title: document.getElementById('titleInput').value.trim(),
           content,
           category: selectedCategory,
-          tags: parseTags(document.getElementById(&#39;tagsInput&#39;).value),
+          tags: parseTags(document.getElementById('tagsInput').value),
           pinned: composerPinned
         };
 
         try {
           await createIdea(payload);
-          document.getElementById(&#39;titleInput&#39;).value = &#39;&#39;;
-          contentEl.value = &#39;&#39;;
-          document.getElementById(&#39;tagsInput&#39;).value = &#39;&#39;;
+          document.getElementById('titleInput').value = '';
+          contentEl.value = '';
+          document.getElementById('tagsInput').value = '';
           composerPinned = false;
-          document.getElementById(&#39;pinToggleBtn&#39;).classList.remove(&#39;active&#39;);
+          document.getElementById('pinToggleBtn').classList.remove('active');
           updateWordCount();
           renderVault();
-          showToast(t(&#39;toastSaved&#39;));
-          switchTab(&#39;vault&#39;);
+          showToast(t('toastSaved'));
+          switchTab('vault');
         } catch (err) {
-          showToast(t(&#39;toastError&#39;));
+          showToast(t('toastError'));
         } finally {
           btn.disabled = false;
-          btn.innerHTML = `&lt;i data-lucide=&quot;sparkles&quot;&gt;&lt;/i&gt; &lt;span&gt;${escapeHtml(t(&#39;btnSave&#39;))}&lt;/span&gt;`;
+          btn.innerHTML = `<i data-lucide="sparkles"></i> <span>${escapeHtml(t('btnSave'))}</span>`;
           refreshIcons();
         }
       }
 
       function openEditModal(id) {
-        const idea = ideas.find(i =&gt; i.id === id);
+        const idea = ideas.find(i => i.id === id);
         if (!idea) return;
-        document.getElementById(&#39;editId&#39;).value = idea.id;
-        document.getElementById(&#39;editTitle&#39;).value = idea.title || &#39;&#39;;
-        document.getElementById(&#39;editContent&#39;).value = idea.content || &#39;&#39;;
-        document.getElementById(&#39;editTags&#39;).value = (idea.tags || []).join(&#39;، &#39;);
+        document.getElementById('editId').value = idea.id;
+        document.getElementById('editTitle').value = idea.title || '';
+        document.getElementById('editContent').value = idea.content || '';
+        document.getElementById('editTags').value = (idea.tags || []).join('، ');
         const meta = CATEGORY_META[idea.category] || CATEGORY_META.random;
-        document.getElementById(&#39;editModalMeta&#39;).textContent = `${t(meta.key)} • ${formatDate(idea.created_at)}`;
-        document.getElementById(&#39;editModal&#39;).classList.add(&#39;open&#39;);
+        document.getElementById('editModalMeta').textContent = `${t(meta.key)} • ${formatDate(idea.created_at)}`;
+        document.getElementById('editModal').classList.add('open');
       }
 
       async function handleEditSave(e) {
         e.preventDefault();
-        const id = document.getElementById(&#39;editId&#39;).value;
-        const content = document.getElementById(&#39;editContent&#39;).value.trim();
+        const id = document.getElementById('editId').value;
+        const content = document.getElementById('editContent').value.trim();
         if (!content) return;
-        const btn = document.getElementById(&#39;saveEditBtn&#39;);
+        const btn = document.getElementById('saveEditBtn');
         btn.disabled = true;
         try {
           await editIdea({
             id,
-            title: document.getElementById(&#39;editTitle&#39;).value.trim(),
+            title: document.getElementById('editTitle').value.trim(),
             content,
-            tags: parseTags(document.getElementById(&#39;editTags&#39;).value)
+            tags: parseTags(document.getElementById('editTags').value)
           });
-          document.getElementById(&#39;editModal&#39;).classList.remove(&#39;open&#39;);
+          document.getElementById('editModal').classList.remove('open');
           renderVault();
-          showToast(t(&#39;toastUpdated&#39;));
+          showToast(t('toastUpdated'));
         } catch (err) {
-          showToast(t(&#39;toastError&#39;));
+          showToast(t('toastError'));
         } finally {
           btn.disabled = false;
         }
       }
 
       const ARABIC_SPARKS = [
-        { id: &#39;sp-1&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ إنّي أسألك علماً نافعاً، ورزقاً طيباً، وعملاً متقبلاً.&#39; },
-        { id: &#39;sp-2&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ اشرح لي صدري، ويسّر لي أمري، وبارك لي في وقتي وجهدي.&#39; },
-        { id: &#39;sp-3&#39;, type: &#39;دعاء&#39;, text: &#39;يا حيّ يا قيّوم برحمتك أستغيث، أصلح لي شأني كلّه ولا تكلني إلى نفسي طرفة عين.&#39; },
-        { id: &#39;sp-4&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ يا معلّم إبراهيم علّمني، ويا مفهّم سليمان فهّمني، وزدني علماً ونوراً.&#39; },
-        { id: &#39;sp-5&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ إنّي أستودعك ما قرأتُ وما حفظتُ وما تعلّمتُ، فردّه إليّ عند حاجتي إليه.&#39; },
-        { id: &#39;sp-6&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ ارزقني طمأنينةً تسع صدري، وتوفيقاً يرافق خطاي، وفتحاً قريباً في كل ما أرجوه.&#39; },
-        { id: &#39;sp-7&#39;, type: &#39;دعاء&#39;, text: &#39;ربّ إنّي لما أنزلتَ إليّ من خيرٍ فقير، فاجعل لي من كل همٍّ فرجاً ومن كل ضيقٍ مخرجاً.&#39; },
-        { id: &#39;sp-8&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ اجعل القادم من أيامي أجمل مما مضى، وبارك لي في صحتي ووقتي وأحبتي.&#39; },
-        { id: &#39;sp-9&#39;, type: &#39;حكمة عربية&#39;, text: &#39;العلم صيدٌ والكتابة قيدُه، فقيّد صيودك بالحبال الواثقة.&#39; },
-        { id: &#39;sp-10&#39;, type: &#39;حكمة عربية&#39;, text: &#39;قليلٌ دائمٌ خيرٌ من كثيرٍ منقطع.&#39; },
-        { id: &#39;sp-11&#39;, type: &#39;حكمة عربية&#39;, text: &#39;لا تستصغر فكرةً صغيرة؛ فإنّ السيل يبدأ بقطرة، والعلم يبدأ بسؤال.&#39; },
-        { id: &#39;sp-12&#39;, type: &#39;حكمة عربية&#39;, text: &#39;ما خاب من استخار، ولا ندم من استشار، ولا ضاع جهدٌ أُخلصت فيه النيّة.&#39; },
-        { id: &#39;sp-13&#39;, type: &#39;إشراقة&#39;, text: &#39;الهدوء في التفكير، والصدق في السعي، والصبر على الطريق؛ ثلاثةٌ لا تجتمع إلا أثمرت.&#39; },
-        { id: &#39;sp-14&#39;, type: &#39;إشراقة&#39;, text: &#39;تذكّري دائماً أنّكِ لستِ مطالبةً بالكمال، بل بالاستمرار بإحسان.&#39; },
-        { id: &#39;sp-15&#39;, type: &#39;تأمل&#39;, text: &#39;دوّني خواطركِ كما تأتي؛ فربّ جملةٍ تكتبينها اليوم تكون مفتاحاً لبابٍ عظيمٍ غداً.&#39; },
-        { id: &#39;sp-16&#39;, type: &#39;إشراقة&#39;, text: &#39;إذا أغلقتِ باب التشتّت وفتحتِ باب التركيز، اتّسع يومكِ لما ظننتِه مستحيلاً.&#39; },
-        { id: &#39;sp-17&#39;, type: &#39;تأمل&#39;, text: &#39;كلّ خطوةٍ هادئةٍ نحو هدفكِ، وإن بدت يسيرة، هي انتصارٌ على التردّد.&#39; },
-        { id: &#39;sp-18&#39;, type: &#39;حكمة عربية&#39;, text: &#39;من رام العُلا سهرَ الليالي، ومن زرع الإتقان حصد التوفيق.&#39; }
+        { id: 'sp-1', type: 'دعاء', text: 'اللهمّ إنّي أسألك علماً نافعاً، ورزقاً طيباً، وعملاً متقبلاً.' },
+        { id: 'sp-2', type: 'دعاء', text: 'اللهمّ اشرح لي صدري، ويسّر لي أمري، وبارك لي في وقتي وجهدي.' },
+        { id: 'sp-3', type: 'دعاء', text: 'يا حيّ يا قيّوم برحمتك أستغيث، أصلح لي شأني كلّه ولا تكلني إلى نفسي طرفة عين.' },
+        { id: 'sp-4', type: 'دعاء', text: 'اللهمّ يا معلّم إبراهيم علّمني، ويا مفهّم سليمان فهّمني، وزدني علماً ونوراً.' },
+        { id: 'sp-5', type: 'دعاء', text: 'اللهمّ إنّي أستودعك ما قرأتُ وما حفظتُ وما تعلّمتُ، فردّه إليّ عند حاجتي إليه.' },
+        { id: 'sp-6', type: 'دعاء', text: 'اللهمّ ارزقني طمأنينةً تسع صدري، وتوفيقاً يرافق خطاي، وفتحاً قريباً في كل ما أرجوه.' },
+        { id: 'sp-7', type: 'دعاء', text: 'ربّ إنّي لما أنزلتَ إليّ من خيرٍ فقير، فاجعل لي من كل همٍّ فرجاً ومن كل ضيقٍ مخرجاً.' },
+        { id: 'sp-8', type: 'دعاء', text: 'اللهمّ اجعل القادم من أيامي أجمل مما مضى، وبارك لي في صحتي ووقتي وأحبتي.' },
+        { id: 'sp-9', type: 'حكمة عربية', text: 'العلم صيدٌ والكتابة قيدُه، فقيّد صيودك بالحبال الواثقة.' },
+        { id: 'sp-10', type: 'حكمة عربية', text: 'قليلٌ دائمٌ خيرٌ من كثيرٍ منقطع.' },
+        { id: 'sp-11', type: 'حكمة عربية', text: 'لا تستصغر فكرةً صغيرة؛ فإنّ السيل يبدأ بقطرة، والعلم يبدأ بسؤال.' },
+        { id: 'sp-12', type: 'حكمة عربية', text: 'ما خاب من استخار، ولا ندم من استشار، ولا ضاع جهدٌ أُخلصت فيه النيّة.' },
+        { id: 'sp-13', type: 'إشراقة', text: 'الهدوء في التفكير، والصدق في السعي، والصبر على الطريق؛ ثلاثةٌ لا تجتمع إلا أثمرت.' },
+        { id: 'sp-14', type: 'إشراقة', text: 'تذكّري دائماً أنّكِ لستِ مطالبةً بالكمال، بل بالاستمرار بإحسان.' },
+        { id: 'sp-15', type: 'تأمل', text: 'دوّني خواطركِ كما تأتي؛ فربّ جملةٍ تكتبينها اليوم تكون مفتاحاً لبابٍ عظيمٍ غداً.' },
+        { id: 'sp-16', type: 'إشراقة', text: 'إذا أغلقتِ باب التشتّت وفتحتِ باب التركيز، اتّسع يومكِ لما ظننتِه مستحيلاً.' },
+        { id: 'sp-17', type: 'تأمل', text: 'كلّ خطوةٍ هادئةٍ نحو هدفكِ، وإن بدت يسيرة، هي انتصارٌ على التردّد.' },
+        { id: 'sp-18', type: 'حكمة عربية', text: 'من رام العُلا سهرَ الليالي، ومن زرع الإتقان حصد التوفيق.' }
       ];
 
       function openRandomSpark() {
         let pool = ARABIC_SPARKS;
-        if (pool.length &gt; 1 &amp;&amp; currentSparkId) {
-          pool = pool.filter(item =&gt; item.id !== currentSparkId);
+        if (pool.length > 1 && currentSparkId) {
+          pool = pool.filter(item => item.id !== currentSparkId);
         }
         const pick = pool[Math.floor(Math.random() * pool.length)];
         currentSparkId = pick.id;
-        document.getElementById(&#39;sparkMeta&#39;).textContent = pick.type;
-        document.getElementById(&#39;sparkBody&#39;).innerHTML = `
-          &lt;div dir=&quot;rtl&quot; style=&quot;font-family:&#39;Amiri&#39;, serif; font-size:1.45rem; line-height:2; text-align:center; padding:8px 4px; color:var(--text-main);&quot;&gt;
+        document.getElementById('sparkMeta').textContent = pick.type;
+        document.getElementById('sparkBody').innerHTML = `
+          <div dir="rtl" style="font-family:'Amiri', serif; font-size:1.45rem; line-height:2; text-align:center; padding:8px 4px; color:var(--text-main);">
             «${escapeHtml(pick.text)}»
-          &lt;/div&gt;
+          </div>
         `;
-        document.getElementById(&#39;sparkModal&#39;).classList.add(&#39;open&#39;);
+        document.getElementById('sparkModal').classList.add('open');
       }
 
       let recognition = null;
@@ -1975,40 +1975,40 @@
       function toggleVoice() {
         const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
         if (!SR) {
-          showToast(t(&#39;toastVoiceUnsupported&#39;));
+          showToast(t('toastVoiceUnsupported'));
           return;
         }
-        if (listening &amp;&amp; recognition) {
+        if (listening && recognition) {
           recognition.stop();
           return;
         }
-        const btn = document.getElementById(&#39;voiceBtn&#39;);
-        const label = document.getElementById(&#39;voiceLabel&#39;);
-        const contentEl = document.getElementById(&#39;contentInput&#39;);
+        const btn = document.getElementById('voiceBtn');
+        const label = document.getElementById('voiceLabel');
+        const contentEl = document.getElementById('contentInput');
 
         recognition = new SR();
-        recognition.lang = currentLang === &#39;ar&#39; ? &#39;ar-SA&#39; : currentLang === &#39;fr&#39; ? &#39;fr-FR&#39; : &#39;en-US&#39;;
+        recognition.lang = currentLang === 'ar' ? 'ar-SA' : currentLang === 'fr' ? 'fr-FR' : 'en-US';
         recognition.interimResults = false;
 
-        recognition.onstart = () =&gt; {
+        recognition.onstart = () => {
           listening = true;
-          btn.classList.add(&#39;listening&#39;);
-          label.textContent = t(&#39;btnListening&#39;);
+          btn.classList.add('listening');
+          label.textContent = t('btnListening');
         };
-        recognition.onresult = ev =&gt; {
+        recognition.onresult = ev => {
           const spoken = ev.results[0][0].transcript;
           contentEl.value = contentEl.value ? `${contentEl.value.trim()} ${spoken}` : spoken;
           updateWordCount();
         };
-        recognition.onend = () =&gt; {
+        recognition.onend = () => {
           listening = false;
-          btn.classList.remove(&#39;listening&#39;);
-          label.textContent = t(&#39;btnVoice&#39;);
+          btn.classList.remove('listening');
+          label.textContent = t('btnVoice');
         };
-        recognition.onerror = () =&gt; {
+        recognition.onerror = () => {
           listening = false;
-          btn.classList.remove(&#39;listening&#39;);
-          label.textContent = t(&#39;btnVoice&#39;);
+          btn.classList.remove('listening');
+          label.textContent = t('btnVoice');
         };
         try {
           recognition.start();
@@ -2016,117 +2016,117 @@
       }
 
       function bindEvents() {
-        document.querySelectorAll(&#39;.lang-btn&#39;).forEach(btn =&gt; {
-          btn.addEventListener(&#39;click&#39;, () =&gt; setLanguage(btn.dataset.lang));
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
         });
 
-        document.getElementById(&#39;tabWrite&#39;).addEventListener(&#39;click&#39;, () =&gt; switchTab(&#39;write&#39;));
-        document.getElementById(&#39;tabVault&#39;).addEventListener(&#39;click&#39;, () =&gt; switchTab(&#39;vault&#39;));
-        document.getElementById(&#39;randomSparkBtn&#39;).addEventListener(&#39;click&#39;, openRandomSpark);
+        document.getElementById('tabWrite').addEventListener('click', () => switchTab('write'));
+        document.getElementById('tabVault').addEventListener('click', () => switchTab('vault'));
+        document.getElementById('randomSparkBtn').addEventListener('click', openRandomSpark);
 
-        document.querySelectorAll(&#39;#categoryGrid .mood-chip&#39;).forEach(chip =&gt; {
-          chip.addEventListener(&#39;click&#39;, () =&gt; {
+        document.querySelectorAll('#categoryGrid .mood-chip').forEach(chip => {
+          chip.addEventListener('click', () => {
             selectedCategory = chip.dataset.cat;
-            document.querySelectorAll(&#39;#categoryGrid .mood-chip&#39;).forEach(c =&gt; c.classList.toggle(&#39;selected&#39;, c === chip));
+            document.querySelectorAll('#categoryGrid .mood-chip').forEach(c => c.classList.toggle('selected', c === chip));
           });
         });
 
-        document.getElementById(&#39;pinToggleBtn&#39;).addEventListener(&#39;click&#39;, () =&gt; {
+        document.getElementById('pinToggleBtn').addEventListener('click', () => {
           composerPinned = !composerPinned;
-          document.getElementById(&#39;pinToggleBtn&#39;).classList.toggle(&#39;active&#39;, composerPinned);
+          document.getElementById('pinToggleBtn').classList.toggle('active', composerPinned);
         });
 
-        document.getElementById(&#39;contentInput&#39;).addEventListener(&#39;input&#39;, updateWordCount);
-        document.getElementById(&#39;contentInput&#39;).addEventListener(&#39;keydown&#39;, e =&gt; {
-          if ((e.ctrlKey || e.metaKey) &amp;&amp; e.key === &#39;Enter&#39;) handleFormSubmit(e);
+        document.getElementById('contentInput').addEventListener('input', updateWordCount);
+        document.getElementById('contentInput').addEventListener('keydown', e => {
+          if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') handleFormSubmit(e);
         });
 
-        document.getElementById(&#39;ideaForm&#39;).addEventListener(&#39;submit&#39;, handleFormSubmit);
-        document.getElementById(&#39;voiceBtn&#39;).addEventListener(&#39;click&#39;, toggleVoice);
+        document.getElementById('ideaForm').addEventListener('submit', handleFormSubmit);
+        document.getElementById('voiceBtn').addEventListener('click', toggleVoice);
 
-        document.getElementById(&#39;searchInput&#39;).addEventListener(&#39;input&#39;, e =&gt; {
+        document.getElementById('searchInput').addEventListener('input', e => {
           searchQuery = e.target.value;
           renderVault();
         });
 
-        document.getElementById(&#39;ideasContainer&#39;).addEventListener(&#39;click&#39;, async e =&gt; {
-          const btn = e.target.closest(&#39;[data-action]&#39;);
+        document.getElementById('ideasContainer').addEventListener('click', async e => {
+          const btn = e.target.closest('[data-action]');
           if (!btn) return;
-          const card = btn.closest(&#39;.letter-card&#39;);
+          const card = btn.closest('.letter-card');
           if (!card) return;
           const id = card.dataset.id;
           const action = btn.dataset.action;
-          const idea = ideas.find(i =&gt; i.id === id);
+          const idea = ideas.find(i => i.id === id);
           if (!idea) return;
 
-          if (action === &#39;pin&#39;) {
+          if (action === 'pin') {
             try {
               await editIdea({ id, pinned: !idea.pinned });
               renderVault();
             } catch (err) {
-              showToast(t(&#39;toastError&#39;));
+              showToast(t('toastError'));
             }
-          } else if (action === &#39;copy&#39;) {
+          } else if (action === 'copy') {
             copyText(idea.title ? `${idea.title}\n${idea.content}` : idea.content);
-          } else if (action === &#39;edit&#39;) {
+          } else if (action === 'edit') {
             openEditModal(id);
-          } else if (action === &#39;delete&#39;) {
+          } else if (action === 'delete') {
             pendingDeleteId = id;
-            document.getElementById(&#39;deleteModal&#39;).classList.add(&#39;open&#39;);
-          } else if (action === &#39;tag&#39;) {
+            document.getElementById('deleteModal').classList.add('open');
+          } else if (action === 'tag') {
             activeTagFilter = activeTagFilter === btn.dataset.tag ? null : btn.dataset.tag;
             renderFilterPills();
             renderVault();
           }
         });
 
-        document.getElementById(&#39;editForm&#39;).addEventListener(&#39;submit&#39;, handleEditSave);
-        document.getElementById(&#39;closeEditModal&#39;).addEventListener(&#39;click&#39;, () =&gt; document.getElementById(&#39;editModal&#39;).classList.remove(&#39;open&#39;));
-        document.getElementById(&#39;cancelEditBtn&#39;).addEventListener(&#39;click&#39;, () =&gt; document.getElementById(&#39;editModal&#39;).classList.remove(&#39;open&#39;));
-        document.getElementById(&#39;copyEditBtn&#39;).addEventListener(&#39;click&#39;, () =&gt; {
-          const title = document.getElementById(&#39;editTitle&#39;).value.trim();
-          const body = document.getElementById(&#39;editContent&#39;).value.trim();
+        document.getElementById('editForm').addEventListener('submit', handleEditSave);
+        document.getElementById('closeEditModal').addEventListener('click', () => document.getElementById('editModal').classList.remove('open'));
+        document.getElementById('cancelEditBtn').addEventListener('click', () => document.getElementById('editModal').classList.remove('open'));
+        document.getElementById('copyEditBtn').addEventListener('click', () => {
+          const title = document.getElementById('editTitle').value.trim();
+          const body = document.getElementById('editContent').value.trim();
           copyText(title ? `${title}\n${body}` : body);
         });
-        document.getElementById(&#39;editModal&#39;).addEventListener(&#39;click&#39;, e =&gt; {
-          if (e.target.id === &#39;editModal&#39;) e.currentTarget.classList.remove(&#39;open&#39;);
+        document.getElementById('editModal').addEventListener('click', e => {
+          if (e.target.id === 'editModal') e.currentTarget.classList.remove('open');
         });
 
-        document.getElementById(&#39;anotherSparkBtn&#39;).addEventListener(&#39;click&#39;, openRandomSpark);
-        document.getElementById(&#39;closeSparkModal&#39;).addEventListener(&#39;click&#39;, () =&gt; document.getElementById(&#39;sparkModal&#39;).classList.remove(&#39;open&#39;));
-        document.getElementById(&#39;copySparkBtn&#39;).addEventListener(&#39;click&#39;, () =&gt; {
-          const pick = ARABIC_SPARKS.find(i =&gt; i.id === currentSparkId);
+        document.getElementById('anotherSparkBtn').addEventListener('click', openRandomSpark);
+        document.getElementById('closeSparkModal').addEventListener('click', () => document.getElementById('sparkModal').classList.remove('open'));
+        document.getElementById('copySparkBtn').addEventListener('click', () => {
+          const pick = ARABIC_SPARKS.find(i => i.id === currentSparkId);
           if (pick) copyText(pick.text);
         });
-        document.getElementById(&#39;sparkModal&#39;).addEventListener(&#39;click&#39;, e =&gt; {
-          if (e.target.id === &#39;sparkModal&#39;) e.currentTarget.classList.remove(&#39;open&#39;);
+        document.getElementById('sparkModal').addEventListener('click', e => {
+          if (e.target.id === 'sparkModal') e.currentTarget.classList.remove('open');
         });
 
-        document.getElementById(&#39;closeDeleteModal&#39;).addEventListener(&#39;click&#39;, () =&gt; document.getElementById(&#39;deleteModal&#39;).classList.remove(&#39;open&#39;));
-        document.getElementById(&#39;cancelDeleteBtn&#39;).addEventListener(&#39;click&#39;, () =&gt; document.getElementById(&#39;deleteModal&#39;).classList.remove(&#39;open&#39;));
-        document.getElementById(&#39;confirmDeleteBtn&#39;).addEventListener(&#39;click&#39;, async () =&gt; {
+        document.getElementById('closeDeleteModal').addEventListener('click', () => document.getElementById('deleteModal').classList.remove('open'));
+        document.getElementById('cancelDeleteBtn').addEventListener('click', () => document.getElementById('deleteModal').classList.remove('open'));
+        document.getElementById('confirmDeleteBtn').addEventListener('click', async () => {
           if (!pendingDeleteId) return;
           const idToDel = pendingDeleteId;
           pendingDeleteId = null;
-          document.getElementById(&#39;deleteModal&#39;).classList.remove(&#39;open&#39;);
+          document.getElementById('deleteModal').classList.remove('open');
           try {
             await removeIdea(idToDel);
             renderVault();
-            showToast(t(&#39;toastDeleted&#39;));
+            showToast(t('toastDeleted'));
           } catch (err) {
-            showToast(t(&#39;toastError&#39;));
+            showToast(t('toastError'));
           }
         });
-        document.getElementById(&#39;deleteModal&#39;).addEventListener(&#39;click&#39;, e =&gt; {
-          if (e.target.id === &#39;deleteModal&#39;) e.currentTarget.classList.remove(&#39;open&#39;);
+        document.getElementById('deleteModal').addEventListener('click', e => {
+          if (e.target.id === 'deleteModal') e.currentTarget.classList.remove('open');
         });
       }
 
       function init() {
-        let savedLang = &#39;ar&#39;;
+        let savedLang = 'ar';
         try {
           const stored = localStorage.getItem(STORAGE_LANG_KEY);
-          if (stored &amp;&amp; translations[stored]) savedLang = stored;
+          if (stored && translations[stored]) savedLang = stored;
         } catch (e) {}
 
         bindEvents();
@@ -2134,8 +2134,8 @@
         fetchIdeas();
       }
 
-      window.addEventListener(&#39;DOMContentLoaded&#39;, init);
+      window.addEventListener('DOMContentLoaded', init);
     })();
-  &lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+  </script>
+</body>
+</html>
