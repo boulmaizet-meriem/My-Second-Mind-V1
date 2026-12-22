@@ -1,0 +1,2143 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot; /&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+  &lt;title&gt;The Second Mind&lt;/title&gt;
+  &lt;meta name=&quot;theme-color&quot; content=&quot;#ec4899&quot; /&gt;
+  &lt;link rel=&quot;icon&quot; type=&quot;image/svg+xml&quot; href=&quot;data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f9a8d4%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ec4899%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22128%22%20fill%3D%22url%28%23bg%29%22/%3E%3Cg%20transform%3D%22translate%28112%2C%20112%29%20scale%2812%29%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%205a3%203%200%201%200-5.997.125%204%204%200%200%200-2.526%205.77%204%204%200%200%200%20.556%206.588A4%204%200%201%200%2012%2018Z%22/%3E%3Cpath%20d%3D%22M12%205a3%203%200%201%201%205.997.125%204%204%200%200%201%202.526%205.77%204%204%200%200%201-.556%206.588A4%204%200%201%201%2012%2018Z%22/%3E%3Cpath%20d%3D%22M15%2013a4.5%204.5%200%200%201-3-4%204.5%204.5%200%200%201-3%204%22/%3E%3Cpath%20d%3D%22M12%2018v4%22/%3E%3C/g%3E%3C/svg%3E&quot; /&gt;
+  &lt;link rel=&quot;apple-touch-icon&quot; href=&quot;data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f9a8d4%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ec4899%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22128%22%20fill%3D%22url%28%23bg%29%22/%3E%3Cg%20transform%3D%22translate%28112%2C%20112%29%20scale%2812%29%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%205a3%203%200%201%200-5.997.125%204%204%200%200%200-2.526%205.77%204%204%200%200%200%20.556%206.588A4%204%200%201%200%2012%2018Z%22/%3E%3Cpath%20d%3D%22M12%205a3%203%200%201%201%205.997.125%204%204%200%200%201%202.526%205.77%204%204%200%200%201-.556%206.588A4%204%200%201%201%2012%2018Z%22/%3E%3Cpath%20d%3D%22M15%2013a4.5%204.5%200%200%201-3-4%204.5%204.5%200%200%201-3%204%22/%3E%3Cpath%20d%3D%22M12%2018v4%22/%3E%3C/g%3E%3C/svg%3E&quot; /&gt;
+
+  &lt;!-- Google Fonts --&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot; /&gt;
+  &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin /&gt;
+  &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&amp;family=Dancing+Script:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot; /&gt;
+
+  &lt;!-- Lucide Icons (SVG-based, crisp everywhere) --&gt;
+  &lt;script src=&quot;https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js&quot;&gt;&lt;/script&gt;
+
+  &lt;style&gt;
+    :root {
+      --bg-blush: #fff5f8;
+      --bg-rose: #ffe4ef;
+      --card-bg: rgba(255, 255, 255, 0.86);
+      --border-soft: #fbcfe8;
+      --border-strong: #f472b6;
+      --pink-primary: #ec4899;
+      --pink-hover: #db2777;
+      --pink-soft: #fdf2f8;
+      --pink-pill: #fce7f3;
+      --text-main: #4a2036;
+      --text-muted: #8c5a73;
+      --shadow-soft: 0 18px 45px rgba(236, 72, 153, 0.13);
+      --shadow-card: 0 10px 30px rgba(190, 24, 93, 0.08);
+      --font-body: &#39;Plus Jakarta Sans&#39;, sans-serif;
+      --font-heading: &#39;Playfair Display&#39;, serif;
+      --font-script: &#39;Dancing Script&#39;, cursive;
+    }
+
+    html[dir=&quot;rtl&quot;] {
+      --font-body: &#39;IBM Plex Sans Arabic&#39;, sans-serif;
+      --font-heading: &#39;Amiri&#39;, serif;
+      font-size: 16px;
+    }
+
+    html[dir=&quot;rtl&quot;] .hero p,
+    html[dir=&quot;rtl&quot;] .form-textarea,
+    html[dir=&quot;rtl&quot;] .idea-excerpt {
+      font-family: var(--font-heading);
+      font-size: 1.08rem;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 12% 18%, rgba(251, 207, 232, 0.78) 0%, transparent 40%),
+        radial-gradient(circle at 88% 12%, rgba(249, 168, 212, 0.48) 0%, transparent 42%),
+        radial-gradient(circle at 80% 85%, rgba(253, 230, 241, 0.92) 0%, transparent 45%),
+        linear-gradient(160deg, #fff7fa 0%, #ffeef5 50%, #fff2f8 100%);
+      min-height: 100vh;
+      padding: 24px 16px 64px;
+      line-height: 1.65;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .lucide {
+      width: 16px;
+      height: 16px;
+      stroke-width: 2.1;
+      flex-shrink: 0;
+    }
+
+    /* =========================================
+       FLOATING AESTHETIC ELEMENTS LAYER
+       ========================================= */
+    .floating-scene {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(55px);
+      opacity: 0.48;
+      animation: orbDrift 18s ease-in-out infinite alternate;
+    }
+
+    .orb-1 {
+      width: 320px;
+      height: 320px;
+      background: #f9a8d4;
+      top: -60px;
+      left: -60px;
+      animation-duration: 16s;
+    }
+
+    .orb-2 {
+      width: 270px;
+      height: 270px;
+      background: #ddd6fe;
+      bottom: 8%;
+      right: -40px;
+      animation-duration: 21s;
+      animation-delay: -5s;
+    }
+
+    .orb-3 {
+      width: 230px;
+      height: 230px;
+      background: #fbcfe8;
+      top: 46%;
+      left: 65%;
+      animation-duration: 19s;
+      animation-delay: -9s;
+    }
+
+    .float-item {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      filter: drop-shadow(0 8px 16px rgba(236, 72, 153, 0.2));
+      animation: floatGentle var(--dur, 12s) ease-in-out infinite;
+      animation-delay: var(--delay, 0s);
+      will-change: transform, opacity;
+    }
+
+    .float-item.soft-bubble {
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.96), rgba(249, 168, 212, 0.42));
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 8px 22px rgba(236, 72, 153, 0.14);
+      opacity: 0.72;
+    }
+
+    .float-item.twinkle {
+      animation: floatTwinkle var(--dur, 9s) ease-in-out infinite;
+      animation-delay: var(--delay, 0s);
+    }
+
+    @keyframes orbDrift {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(28px, -24px) scale(1.08); }
+      100% { transform: translate(-22px, 26px) scale(0.96); }
+    }
+
+    @keyframes floatGentle {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+      33% { transform: translate3d(12px, -22px, 0) rotate(7deg); }
+      66% { transform: translate3d(-10px, -10px, 0) rotate(-6deg); }
+    }
+
+    @keyframes floatTwinkle {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(0.92) rotate(0deg); opacity: 0.45; }
+      50% { transform: translate3d(8px, -18px, 0) scale(1.16) rotate(12deg); opacity: 0.85; }
+    }
+
+    @keyframes heroBob {
+      0%, 100% { transform: translateY(0) rotate(-4deg); }
+      50% { transform: translateY(-6px) rotate(-1deg); }
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .brand-mini {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--pink-hover);
+      background: rgba(255, 255, 255, 0.86);
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 4px 12px rgba(236, 72, 153, 0.08);
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+      box-shadow: 0 4px 12px rgba(236, 72, 153, 0.08);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .lang-btn:hover {
+      color: var(--pink-hover);
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, #f472b6, #ec4899);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);
+    }
+
+    /* Hero Header */
+    .hero {
+      text-align: center;
+      margin-bottom: 26px;
+      padding: 10px;
+    }
+
+    .hero-icon {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 14px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #f9a8d4, #ec4899);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 14px 28px rgba(236, 72, 153, 0.28);
+      animation: heroBob 4.5s ease-in-out infinite;
+    }
+
+    .hero-signature {
+      font-family: var(--font-script);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--pink-primary);
+      line-height: 1.2;
+      margin-bottom: 2px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero h1 {
+      font-family: &#39;Playfair Display&#39;, serif;
+      font-size: clamp(2.1rem, 5vw, 3.1rem);
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    /* Navigation Tabs */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: rgba(255, 255, 255, 0.86);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--pink-hover);
+      transform: translateY(-1px);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, #f472b6, #ec4899);
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 10px 22px rgba(236, 72, 153, 0.28);
+    }
+
+    .tab-btn.spark-btn {
+      background: linear-gradient(135deg, #fffbeb, #fef3c7);
+      color: #b45309;
+      border-color: #fde68a;
+    }
+
+    .tab-btn.spark-btn:hover {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      color: #92400e;
+    }
+
+    .tab-badge {
+      background: rgba(255, 255, 255, 0.28);
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+    }
+
+    .tab-btn:not(.active) .tab-badge {
+      background: var(--pink-pill);
+      color: var(--pink-hover);
+    }
+
+    /* Main Card */
+    .glass-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(251, 207, 232, 0.92);
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .view-section {
+      display: none;
+      animation: fadeUp 0.35s ease;
+    }
+
+    .view-section.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Form Elements */
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 9px;
+      gap: 8px;
+    }
+
+    .form-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .form-label .lucide {
+      color: var(--pink-primary);
+    }
+
+    .voice-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--pink-soft);
+      color: var(--pink-hover);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .voice-btn:hover {
+      background: var(--pink-pill);
+    }
+
+    .voice-btn.listening {
+      background: #e11d48;
+      color: #ffffff;
+      border-color: #e11d48;
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 13px 17px;
+      border-radius: 16px;
+      border: 1.5px solid var(--border-soft);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.97rem;
+      transition: all 0.2s ease;
+      outline: none;
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: var(--pink-primary);
+      box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.12);
+      background: #ffffff;
+    }
+
+    .form-textarea {
+      min-height: 200px;
+      resize: vertical;
+      line-height: 1.9;
+      background-image: linear-gradient(transparent 95%, rgba(251, 207, 232, 0.36) 95%);
+      background-size: 100% 34px;
+      padding-top: 14px;
+    }
+
+    .textarea-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 14px;
+      align-items: end;
+    }
+
+    /* Category Chips */
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .mood-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border-soft);
+      background: #ffffff;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .mood-chip .lucide {
+      color: #f472b6;
+      width: 15px;
+      height: 15px;
+    }
+
+    .mood-chip.selected {
+      background: var(--pink-pill);
+      border-color: var(--pink-primary);
+      color: var(--pink-hover);
+      box-shadow: 0 4px 12px rgba(236, 72, 153, 0.15);
+    }
+
+    .mood-chip.selected .lucide {
+      color: var(--pink-hover);
+    }
+
+    .pin-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 13px 18px;
+      border-radius: 16px;
+      border: 1.5px solid var(--border-soft);
+      background: #ffffff;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .pin-toggle-btn.active {
+      background: #fef3c7;
+      border-color: #f59e0b;
+      color: #b45309;
+    }
+
+    /* Submit Button */
+    .submit-btn {
+      width: 100%;
+      padding: 15px 24px;
+      border: none;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #f472b6 0%, #ec4899 60%, #db2777 100%);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 1.03rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 12px 26px rgba(236, 72, 153, 0.32);
+      transition: all 0.25s ease;
+      margin-top: 6px;
+    }
+
+    .submit-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(236, 72, 153, 0.4);
+    }
+
+    .submit-btn:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+    }
+
+    /* Vault Header &amp; Filters */
+    .vault-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .vault-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .capsule-title {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      color: var(--text-main);
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+      max-width: 340px;
+    }
+
+    .search-box .search-ico {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--pink-primary);
+      pointer-events: none;
+    }
+
+    html[dir=&quot;ltr&quot;] .search-box .search-ico { left: 14px; }
+    html[dir=&quot;rtl&quot;] .search-box .search-ico { right: 14px; }
+
+    .search-box input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border-soft);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    html[dir=&quot;ltr&quot;] .search-box input { padding-left: 38px; }
+    html[dir=&quot;rtl&quot;] .search-box input { padding-right: 38px; }
+
+    .search-box input:focus {
+      border-color: var(--pink-primary);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .filter-pill {
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: #ffffff;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-pill.active {
+      background: linear-gradient(135deg, #f472b6, #ec4899);
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    /* Ideas Grid */
+    .letters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+      gap: 18px;
+    }
+
+    .letter-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border-soft);
+      border-radius: 22px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow-card);
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .letter-card::before {
+      content: &#39;&#39;;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #f9a8d4, #ec4899);
+    }
+
+    .letter-card.pinned::before {
+      background: linear-gradient(90deg, #fbbf24, #f472b6);
+    }
+
+    .letter-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #fdf2f8;
+      color: #be185d;
+      border: 1px solid #fbcfe8;
+    }
+
+    .status-pill .lucide {
+      width: 13px;
+      height: 13px;
+    }
+
+    .card-icon-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .mini-icon-btn {
+      background: transparent;
+      border: none;
+      color: #c084a1;
+      cursor: pointer;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .mini-icon-btn:hover {
+      background: var(--pink-soft);
+      color: var(--pink-hover);
+    }
+
+    .mini-icon-btn.pinned-active {
+      color: #d97706;
+      background: #fef3c7;
+    }
+
+    .mini-icon-btn.danger:hover {
+      background: #fee2e2;
+      color: #dc2626;
+    }
+
+    .letter-subject {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.4;
+      word-break: break-word;
+    }
+
+    .idea-excerpt {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      white-space: pre-line;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag-chip {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--pink-hover);
+      background: var(--pink-soft);
+      border: 1px solid var(--border-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .tag-chip:hover {
+      background: var(--pink-pill);
+    }
+
+    .card-footer-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      padding-top: 8px;
+      border-top: 1px solid #fce7f3;
+    }
+
+    .card-footer-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .card-action-btn {
+      width: 100%;
+      padding: 9px 14px;
+      border-radius: 13px;
+      border: none;
+      background: linear-gradient(135deg, #f472b6, #ec4899);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.2s ease;
+    }
+
+    .card-action-btn:hover {
+      opacity: 0.92;
+    }
+
+    /* Empty State */
+    .empty-state {
+      text-align: center;
+      padding: 46px 20px;
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      color: var(--text-main);
+      margin: 12px 0 6px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: #4a2036;
+      color: #ffffff;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: 0 12px 30px rgba(74, 32, 54, 0.28);
+      opacity: 0;
+      transition: all 0.35s ease;
+      z-index: 2000;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(74, 32, 54, 0.48);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 1500;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+      animation: fadeUp 0.25s ease;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 600px;
+      max-height: 88vh;
+      overflow-y: auto;
+      border-radius: 26px;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 24px 60px rgba(74, 32, 54, 0.25);
+    }
+
+    .modal-header {
+      background: linear-gradient(135deg, #fdf2f8, #fce7f3);
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .modal-title {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .modal-sub {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .modal-close {
+      background: #ffffff;
+      border: 1px solid var(--border-soft);
+      color: var(--text-main);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .modal-body {
+      padding: 24px;
+      font-size: 0.98rem;
+      line-height: 1.85;
+      color: var(--text-main);
+    }
+
+    .confirm-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      padding: 0 24px 22px;
+      flex-wrap: wrap;
+    }
+
+    .btn-cancel {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: #fff;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-primary-sm {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, #f472b6, #ec4899);
+      color: #fff;
+      font-family: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-danger {
+      padding: 10px 18px;
+      border-radius: 12px;
+      border: none;
+      background: #e11d48;
+      color: #fff;
+      font-family: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    .site-footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    @media (max-width: 640px) {
+      .glass-card {
+        padding: 22px 16px;
+      }
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .search-box {
+        max-width: 100%;
+      }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- Floating Aesthetic Elements --&gt;
+  &lt;div class=&quot;floating-scene&quot; aria-hidden=&quot;true&quot;&gt;
+    &lt;div class=&quot;orb orb-1&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;orb orb-2&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;orb orb-3&quot;&gt;&lt;/div&gt;
+
+    <div class="float-item soft-bubble" style="width:28px;height:28px;top:14%;left:7%;--dur:14s;--delay:0s;"></div>
+    <div class="float-item soft-bubble" style="width:18px;height:18px;top:72%;left:10%;--dur:11s;--delay:-3s;"></div>
+    <div class="float-item soft-bubble" style="width:34px;height:34px;top:24%;right:6%;--dur:16s;--delay:-6s;"></div>
+    <div class="float-item soft-bubble" style="width:22px;height:22px;bottom:16%;right:12%;--dur:13s;--delay:-2s;"></div>
+
+    <div class="float-item twinkle" style="top:12%;right:17%;--dur:8s;--delay:-1s;">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="#ec4899" opacity="0.55">
+        <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+      </svg>
+    </div>
+
+    <div class="float-item" style="top:20%;left:14%;--dur:17s;--delay:-2s;">
+      <svg width="44" height="30" viewBox="0 0 48 32" fill="#f9a8d4" opacity="0.48">
+        <path d="M38 28H12a9 9 0 0 1-1.3-17.9A12 12 0 0 1 33.8 11 8.5 8.5 0 0 1 38 28Z"/>
+      </svg>
+    </div>
+
+    <div class="float-item" style="top:38%;right:9%;--dur:15s;--delay:-4s;">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="#c084fc" opacity="0.5">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+    </div>
+
+    <div class="float-item twinkle" style="top:58%;left:5%;--dur:11s;--delay:-3s;">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6">
+        <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/>
+        <path d="M9 18h6"/><path d="M10 22h4"/>
+      </svg>
+    </div>
+
+    <div class="float-item" style="bottom:20%;left:15%;--dur:12s;--delay:-7s;">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#f472b6" opacity="0.45">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+      </svg>
+    </div>
+
+    <div class="float-item" style="top:64%;right:7%;--dur:13s;--delay:-5s;">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#db2777" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.48">
+        <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/>
+      </svg>
+    </div>
+
+    <div class="float-item twinkle" style="top:31%;left:5%;--dur:9.5s;--delay:-4s;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="#f472b6" opacity="0.58">
+        <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+      </svg>
+    </div>
+
+    <div class="float-item twinkle" style="bottom:11%;right:22%;--dur:10s;--delay:-6s;">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#ec4899" opacity="0.52">
+        <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+      </svg>
+    </div>
+  &lt;/div&gt;
+
+  &lt;div class=&quot;container&quot;&gt;
+    &lt;!-- Top Bar --&gt;
+    &lt;div class=&quot;top-bar&quot;&gt;
+      &lt;div class=&quot;brand-mini&quot;&gt;
+        &lt;i data-lucide=&quot;shield-check&quot;&gt;&lt;/i&gt;
+        &lt;span data-i18n=&quot;privateBadge&quot;&gt;محفوظ بخصوصية في Google Drive&lt;/span&gt;
+      &lt;/div&gt;
+
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn active" data-lang="ar">العربية</button>
+        <button type="button" class="lang-btn" data-lang="fr">FR</button>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-icon">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/>
+          <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/>
+          <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/>
+          <path d="M12 18v4"/>
+        </svg>
+      </div>
+      <div class="hero-signature">Boulmaizet Meriem</div>
+      <h1>The Second Mind</h1>
+      <p data-i18n="heroSubtitle">مساحتكِ الهادئة لالتقاط الأفكار العشوائية والشرارات الإبداعية قبل أن تتلاشى، وحفظها بلمسة سحرية.</p>
+    </header>
+
+    <!-- Tabs -->
+    <nav class="tabs">
+      <button type="button" class="tab-btn active" id="tabWrite">
+        <i data-lucide="feather"></i>
+        <span data-i18n="tabWrite">تدوين فكرة</span>
+      </button>
+      <button type="button" class="tab-btn" id="tabVault">
+        <i data-lucide="archive"></i>
+        <span data-i18n="tabVault">خزنة أفكاري</span>
+        <span class="tab-badge" id="ideaCount">0</span>
+      </button>
+      <button type="button" class="tab-btn spark-btn" id="randomSparkBtn">
+        <i data-lucide="sparkles"></i>
+        <span data-i18n="btnRandom">إشراقة ودعاء</span>
+      </button>
+    </nav>
+
+    <!-- Main Glass Card -->
+    <main class="glass-card">
+      <!-- Capture View -->
+      <section id="viewWrite" class="view-section active">
+        <form id="ideaForm">
+          <div class="form-group">
+            <div class="form-label-row">
+              <label class="form-label" for="titleInput">
+                <i data-lucide="wand-2"></i>
+                <span data-i18n="labelTitle">عنوان الفكرة (اختياري)</span>
+              </label>
+            </div>
+            <input type="text" id="titleInput" class="form-input" maxlength="120" data-i18n-placeholder="placeholderTitle" placeholder="مثال: فكرة مشروع جديد أو خاطرة منتصف الليل..." />
+          </div>
+
+          <div class="form-group">
+            <div class="form-label-row">
+              <label class="form-label">
+                <i data-lucide="layers"></i>
+                <span data-i18n="labelCategory">تصنيف الفكرة</span>
+              </label>
+            </div>
+            <div class="chip-grid" id="categoryGrid">
+              <button type="button" class="mood-chip selected" data-cat="random">
+                <i data-lucide="zap"></i>
+                <span data-i18n="catRandom">عشوائية</span>
+              </button>
+              <button type="button" class="mood-chip" data-cat="project">
+                <i data-lucide="rocket"></i>
+                <span data-i18n="catProject">مشروع</span>
+              </button>
+              <button type="button" class="mood-chip" data-cat="creative">
+                <i data-lucide="palette"></i>
+                <span data-i18n="catCreative">محتوى وإبداع</span>
+              </button>
+              <button type="button" class="mood-chip" data-cat="study">
+                <i data-lucide="book-open"></i>
+                <span data-i18n="catStudy">دراسة وتعلم</span>
+              </button>
+              <button type="button" class="mood-chip" data-cat="thought">
+                <i data-lucide="feather"></i>
+                <span data-i18n="catThought">خاطرة</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="form-label-row">
+              <label class="form-label" for="contentInput">
+                <i data-lucide="lightbulb"></i>
+                <span data-i18n="labelContent">فكرتكِ العشوائية</span>
+              </label>
+              <button type="button" class="voice-btn" id="voiceBtn">
+                <i data-lucide="mic"></i>
+                <span id="voiceLabel" data-i18n="btnVoice">إملاء صوتي</span>
+              </button>
+            </div>
+            <textarea id="contentInput" class="form-textarea" required data-i18n-placeholder="placeholderContent" placeholder="اكتبي كل ما يخطر ببالكِ بحرية... (Ctrl + Enter للحفظ السريع)"></textarea>
+            <div class="textarea-footer">
+              <span data-i18n="privacyNote">تُحفظ أفكاركِ بخصوصية تامة في Google Drive الخاص بكِ</span>
+              <span id="wordCountText">0 كلمة</span>
+            </div>
+          </div>
+
+          <div class="grid-2 form-group">
+            <div>
+              <div class="form-label-row">
+                <label class="form-label" for="tagsInput">
+                  <i data-lucide="hash"></i>
+                  <span data-i18n="labelTags">وسوم سريعة (افصلي بفاصلة)</span>
+                </label>
+              </div>
+              <input type="text" id="tagsInput" class="form-input" data-i18n-placeholder="placeholderTags" placeholder="مثال: تصميم، يوتيوب، إلهام" />
+            </div>
+
+            <button type="button" class="pin-toggle-btn" id="pinToggleBtn">
+              <i data-lucide="pin"></i>
+              <span data-i18n="btnPin">تثبيت</span>
+            </button>
+          </div>
+
+          <button type="submit" id="submitBtn" class="submit-btn">
+            <i data-lucide="sparkles"></i>
+            <span data-i18n="btnSave">حفظ في The Second Mind</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Idea Vault View -->
+      <section id="viewVault" class="view-section">
+        <div class="vault-controls">
+          <div class="vault-top-row">
+            <h2 class="capsule-title" data-i18n="vaultHeading">خزنة أفكاري المحفوظة</h2>
+            <div class="search-box">
+              <i data-lucide="search" class="search-ico"></i>
+              <input type="text" id="searchInput" data-i18n-placeholder="placeholderSearch" placeholder="ابحثي في أفكاركِ أو الوسوم..." />
+            </div>
+          </div>
+
+          <div class="filter-pills" id="filterPills"></div>
+        </div>
+
+        <div id="ideasContainer"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span data-i18n="footerText">صُنع بكل</span>
+      <i data-lucide="heart" style="color:#ec4899;fill:#ec4899;width:14px;height:14px;"></i>
+      <span data-i18n="footerPersonal">لأفكاركِ الجميلة — The Second Mind</span>
+    </footer>
+  &lt;/div&gt;
+
+  &lt;!-- Read / Edit Modal --&gt;
+  &lt;div class=&quot;modal-overlay&quot; id=&quot;editModal&quot;&gt;
+    &lt;div class=&quot;modal-card&quot;&gt;
+      &lt;div class=&quot;modal-header&quot;&gt;
+        &lt;div&gt;
+          &lt;h3 class=&quot;modal-title&quot; data-i18n=&quot;editModalTitle&quot;&gt;قراءة وتعديل الفكرة&lt;/h3&gt;
+          &lt;div class=&quot;modal-sub&quot; id=&quot;editModalMeta&quot;&gt;&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;button type=&quot;button&quot; class=&quot;modal-close&quot; id=&quot;closeEditModal&quot;&gt;
+          &lt;i data-lucide=&quot;x&quot;&gt;&lt;/i&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;form id=&quot;editForm&quot;&gt;
+        &lt;div class=&quot;modal-body&quot; style=&quot;display:flex;flex-direction:column;gap:14px;&quot;&gt;
+          &lt;input type=&quot;hidden&quot; id=&quot;editId&quot; /&gt;
+          &lt;input type=&quot;text&quot; id=&quot;editTitle&quot; class=&quot;form-input&quot; data-i18n-placeholder=&quot;placeholderTitle&quot; placeholder=&quot;عنوان الفكرة&quot; /&gt;
+          &lt;textarea id=&quot;editContent&quot; class=&quot;form-textarea&quot; style=&quot;min-height:160px;&quot; required&gt;&lt;/textarea&gt;
+          &lt;input type=&quot;text&quot; id=&quot;editTags&quot; class=&quot;form-input&quot; data-i18n-placeholder=&quot;placeholderTags&quot; placeholder=&quot;وسوم...&quot; /&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;confirm-actions&quot;&gt;
+          &lt;button type=&quot;button&quot; class=&quot;btn-cancel&quot; id=&quot;copyEditBtn&quot;&gt;&lt;i data-lucide=&quot;copy&quot;&gt;&lt;/i&gt; &lt;span data-i18n=&quot;btnCopy&quot;&gt;نسخ&lt;/span&gt;&lt;/button&gt;
+          &lt;button type=&quot;button&quot; class=&quot;btn-cancel&quot; id=&quot;cancelEditBtn&quot; data-i18n=&quot;btnCancel&quot;&gt;إلغاء&lt;/button&gt;
+          &lt;button type=&quot;submit&quot; id=&quot;saveEditBtn&quot; class=&quot;btn-primary-sm&quot; data-i18n=&quot;btnSaveChanges&quot;&gt;حفظ التعديلات&lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/form&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Random Spark Modal --&gt;
+  &lt;div class=&quot;modal-overlay&quot; id=&quot;sparkModal&quot;&gt;
+    &lt;div class=&quot;modal-card&quot; style=&quot;max-width:500px;&quot;&gt;
+      &lt;div class=&quot;modal-header&quot;&gt;
+        &lt;div&gt;
+          &lt;h3 class=&quot;modal-title&quot; data-i18n=&quot;sparkTitle&quot;&gt;✨ إشراقة ودعاء&lt;/h3&gt;
+          &lt;div class=&quot;modal-sub&quot; id=&quot;sparkMeta&quot;&gt;&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;button type=&quot;button&quot; class=&quot;modal-close&quot; id=&quot;closeSparkModal&quot;&gt;
+          &lt;i data-lucide=&quot;x&quot;&gt;&lt;/i&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;modal-body&quot; id=&quot;sparkBody&quot; style=&quot;white-space:pre-line;&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;confirm-actions&quot;&gt;
+        &lt;button type=&quot;button&quot; class=&quot;btn-cancel&quot; id=&quot;copySparkBtn&quot;&gt;&lt;i data-lucide=&quot;copy&quot;&gt;&lt;/i&gt; &lt;span data-i18n=&quot;btnCopy&quot;&gt;نسخ&lt;/span&gt;&lt;/button&gt;
+        &lt;button type=&quot;button&quot; class=&quot;btn-primary-sm&quot; id=&quot;anotherSparkBtn&quot;&gt;&lt;i data-lucide=&quot;shuffle&quot;&gt;&lt;/i&gt; &lt;span data-i18n=&quot;btnAnother&quot;&gt;إشراقة أخرى&lt;/span&gt;&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Delete Confirm Modal --&gt;
+  &lt;div class=&quot;modal-overlay&quot; id=&quot;deleteModal&quot;&gt;
+    &lt;div class=&quot;modal-card&quot; style=&quot;max-width:420px;&quot;&gt;
+      &lt;div class=&quot;modal-header&quot;&gt;
+        &lt;div&gt;
+          &lt;h3 class=&quot;modal-title&quot; data-i18n=&quot;deleteTitle&quot;&gt;حذف الفكرة؟&lt;/h3&gt;
+        &lt;/div&gt;
+        &lt;button type=&quot;button&quot; class=&quot;modal-close&quot; id=&quot;closeDeleteModal&quot;&gt;
+          &lt;i data-lucide=&quot;x&quot;&gt;&lt;/i&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;modal-body&quot; style=&quot;padding-bottom:18px;&quot; data-i18n=&quot;deleteMessage&quot;&gt;
+        هل أنتِ متأكدة من حذف هذه الفكرة نهائياً من خزنة أفكاركِ؟
+      &lt;/div&gt;
+      &lt;div class=&quot;confirm-actions&quot;&gt;
+        &lt;button type=&quot;button&quot; class=&quot;btn-cancel&quot; id=&quot;cancelDeleteBtn&quot; data-i18n=&quot;btnCancel&quot;&gt;إلغاء&lt;/button&gt;
+        &lt;button type=&quot;button&quot; class=&quot;btn-danger&quot; id=&quot;confirmDeleteBtn&quot; data-i18n=&quot;btnDelete&quot;&gt;حذف&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Toast --&gt;
+  &lt;div class=&quot;toast&quot; id=&quot;toast&quot;&gt;
+    &lt;i data-lucide=&quot;check-circle-2&quot; style=&quot;color:#f9a8d4;&quot;&gt;&lt;/i&gt;
+    &lt;span id=&quot;toastText&quot;&gt;&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;script&gt;
+    (function () {
+      const HAS_APPS_SCRIPT = typeof window.google !== &#39;undefined&#39; &amp;&amp; window.google.script &amp;&amp; window.google.script.run;
+      const STORAGE_IDEAS_KEY = &#39;second_mind_gas_preview_v1&#39;;
+      const STORAGE_LANG_KEY = &#39;second_mind_lang_v1&#39;;
+
+      const translations = {
+        ar: {
+          privateBadge: &#39;محفوظ بخصوصية في Google Drive&#39;,
+          heroSubtitle: &#39;مساحتكِ الهادئة لالتقاط الأفكار العشوائية والشرارات الإبداعية قبل أن تتلاشى، وحفظها بلمسة سحرية.&#39;,
+          tabWrite: &#39;تدوين فكرة&#39;,
+          tabVault: &#39;خزنة أفكاري&#39;,
+          btnRandom: &#39;إشراقة ودعاء&#39;,
+          labelTitle: &#39;عنوان الفكرة (اختياري)&#39;,
+          placeholderTitle: &#39;مثال: فكرة مشروع جديد أو خاطرة منتصف الليل...&#39;,
+          labelCategory: &#39;تصنيف الفكرة&#39;,
+          catAll: &#39;الكل&#39;,
+          catPinned: &#39;المثبتة&#39;,
+          catRandom: &#39;عشوائية&#39;,
+          catProject: &#39;مشروع&#39;,
+          catCreative: &#39;محتوى وإبداع&#39;,
+          catStudy: &#39;دراسة وتعلم&#39;,
+          catThought: &#39;خاطرة&#39;,
+          labelContent: &#39;فكرتكِ العشوائية&#39;,
+          placeholderContent: &#39;اكتبي كل ما يخطر ببالكِ بحرية... (Ctrl + Enter للحفظ السريع)&#39;,
+          btnVoice: &#39;إملاء صوتي&#39;,
+          btnListening: &#39;جاري الاستماع...&#39;,
+          privacyNote: &#39;تُحفظ أفكاركِ بخصوصية تامة في Google Drive الخاص بكِ&#39;,
+          labelTags: &#39;وسوم سريعة (افصلي بفاصلة)&#39;,
+          placeholderTags: &#39;مثال: تصميم، يوتيوب، إلهام&#39;,
+          btnPin: &#39;تثبيت&#39;,
+          btnSave: &#39;حفظ في The Second Mind&#39;,
+          btnSaving: &#39;جاري الحفظ...&#39;,
+          vaultHeading: &#39;خزنة أفكاري المحفوظة&#39;,
+          placeholderSearch: &#39;ابحثي في أفكاركِ أو الوسوم...&#39;,
+          loadingText: &#39;جاري تحميل أفكاركِ من Google Drive...&#39;,
+          emptyTitle: &#39;خزنة أفكاركِ بانتظاركِ&#39;,
+          emptySub: &#39;دوّني أول فكرة عشوائية الآن لتبدأ شراراتكِ الإبداعية بالتجمع هنا.&#39;,
+          openEdit: &#39;قراءة وتعديل&#39;,
+          editModalTitle: &#39;قراءة وتعديل الفكرة&#39;,
+          btnCopy: &#39;نسخ&#39;,
+          btnCancel: &#39;إلغاء&#39;,
+          btnSaveChanges: &#39;حفظ التعديلات&#39;,
+          sparkTitle: &#39;✨ إشراقة ودعاء&#39;,
+          btnAnother: &#39;إشراقة أخرى&#39;,
+          deleteTitle: &#39;حذف الفكرة؟&#39;,
+          deleteMessage: &#39;هل أنتِ متأكدة من حذف هذه الفكرة نهائياً من خزنة أفكاركِ؟&#39;,
+          btnDelete: &#39;حذف&#39;,
+          words: &#39;كلمة&#39;,
+          untitled: &#39;فكرة عابرة&#39;,
+          toastSaved: &#39;تم حفظ فكرتكِ في Google Drive بنجاح ✨&#39;,
+          toastUpdated: &#39;تم تحديث الفكرة بنجاح&#39;,
+          toastDeleted: &#39;تم حذف الفكرة&#39;,
+          toastCopied: &#39;تم النسخ إلى الحافظة&#39;,
+          toastError: &#39;حدث خطأ ما، يرجى المحاولة مرة أخرى&#39;,
+          toastVoiceUnsupported: &#39;الإملاء الصوتي غير مدعوم في هذا المتصفح&#39;,
+          footerText: &#39;صُنع بكل&#39;,
+          footerPersonal: &#39;لأفكاركِ الجميلة — The Second Mind&#39;
+        },
+        en: {
+          privateBadge: &#39;Stored privately in Google Drive&#39;,
+          heroSubtitle: &#39;Your dreamy pink sanctuary to capture random ideas, midnight sparks, and creative thoughts before they fade.&#39;,
+          tabWrite: &#39;Capture Idea&#39;,
+          tabVault: &#39;My Idea Vault&#39;,
+          btnRandom: &#39;Random Spark&#39;,
+          labelTitle: &#39;Idea Title (optional)&#39;,
+          placeholderTitle: &#39;e.g., Midnight project spark or sudden inspiration...&#39;,
+          labelCategory: &#39;Category&#39;,
+          catAll: &#39;All&#39;,
+          catPinned: &#39;Pinned&#39;,
+          catRandom: &#39;Random&#39;,
+          catProject: &#39;Project&#39;,
+          catCreative: &#39;Creative&#39;,
+          catStudy: &#39;Study&#39;,
+          catThought: &#39;Thought&#39;,
+          labelContent: &#39;Your Random Idea&#39;,
+          placeholderContent: &#39;Pour out whatever is on your mind... (Ctrl + Enter for quick save)&#39;,
+          btnVoice: &#39;Voice Note&#39;,
+          btnListening: &#39;Listening...&#39;,
+          privacyNote: &#39;Stored privately in your own Google Drive&#39;,
+          labelTags: &#39;Quick Tags (comma separated)&#39;,
+          placeholderTags: &#39;e.g., design, youtube, inspiration&#39;,
+          btnPin: &#39;Pin&#39;,
+          btnSave: &#39;Save to The Second Mind&#39;,
+          btnSaving: &#39;Saving...&#39;,
+          vaultHeading: &#39;Your Saved Ideas&#39;,
+          placeholderSearch: &#39;Search ideas or tags...&#39;,
+          loadingText: &#39;Loading your ideas from Google Drive...&#39;,
+          emptyTitle: &#39;Your Second Mind is waiting&#39;,
+          emptySub: &#39;Capture your very first random spark and watch your ideas bloom here.&#39;,
+          openEdit: &#39;Read &amp; Edit&#39;,
+          editModalTitle: &#39;Read &amp; Edit Idea&#39;,
+          btnCopy: &#39;Copy&#39;,
+          btnCancel: &#39;Cancel&#39;,
+          btnSaveChanges: &#39;Save Changes&#39;,
+          sparkTitle: &#39;✨ Arabic Spark &amp; Du’a&#39;,
+          btnAnother: &#39;Another Spark&#39;,
+          deleteTitle: &#39;Delete Idea?&#39;,
+          deleteMessage: &#39;Are you sure you want to permanently remove this idea from your vault?&#39;,
+          btnDelete: &#39;Delete&#39;,
+          words: &#39;words&#39;,
+          untitled: &#39;Untitled Spark&#39;,
+          toastSaved: &#39;Idea saved privately to Google Drive ✨&#39;,
+          toastUpdated: &#39;Idea updated successfully&#39;,
+          toastDeleted: &#39;Idea removed from your vault&#39;,
+          toastCopied: &#39;Copied to clipboard&#39;,
+          toastError: &#39;Something went wrong. Please try again.&#39;,
+          toastVoiceUnsupported: &#39;Voice dictation is not supported in this browser&#39;,
+          footerText: &#39;Crafted with&#39;,
+          footerPersonal: &#39;for every spark — The Second Mind&#39;
+        },
+        fr: {
+          privateBadge: &#39;Enregistré en privé sur Google Drive&#39;,
+          heroSubtitle: &#39;Ton sanctuaire rose pour capturer tes idées aléatoires et étincelles créatives avant qu’elles ne s’envolent.&#39;,
+          tabWrite: &#39;Capturer une idée&#39;,
+          tabVault: &#39;Mon Coffre&#39;,
+          btnRandom: &#39;Étincelle&#39;,
+          labelTitle: &#39;Titre (optionnel)&#39;,
+          placeholderTitle: &#39;ex. Idée de projet ou pensée de minuit...&#39;,
+          labelCategory: &#39;Catégorie&#39;,
+          catAll: &#39;Tout&#39;,
+          catPinned: &#39;Épinglées&#39;,
+          catRandom: &#39;Aléatoire&#39;,
+          catProject: &#39;Projet&#39;,
+          catCreative: &#39;Créatif&#39;,
+          catStudy: &#39;Études&#39;,
+          catThought: &#39;Pensée&#39;,
+          labelContent: &#39;Ton Idée&#39;,
+          placeholderContent: &#39;Écris librement ce qui te passe par la tête... (Ctrl + Entrée)&#39;,
+          btnVoice: &#39;Dictée vocale&#39;,
+          btnListening: &#39;Écoute...&#39;,
+          privacyNote: &#39;Enregistré en privé dans ton propre Google Drive&#39;,
+          labelTags: &#39;Tags rapides (séparés par des virgules)&#39;,
+          placeholderTags: &#39;ex. design, youtube, inspiration&#39;,
+          btnPin: &#39;Épingler&#39;,
+          btnSave: &#39;Enregistrer dans The Second Mind&#39;,
+          btnSaving: &#39;Enregistrement...&#39;,
+          vaultHeading: &#39;Tes Idées Enregistrées&#39;,
+          placeholderSearch: &#39;Rechercher une idée ou un tag...&#39;,
+          loadingText: &#39;Chargement de tes idées depuis Google Drive...&#39;,
+          emptyTitle: &#39;Ton coffre à idées t’attend&#39;,
+          emptySub: &#39;Note ta première étincelle et laisse tes idées éclore ici.&#39;,
+          openEdit: &#39;Lire &amp; Modifier&#39;,
+          editModalTitle: &#39;Lire &amp; Modifier&#39;,
+          btnCopy: &#39;Copier&#39;,
+          btnCancel: &#39;Annuler&#39;,
+          btnSaveChanges: &#39;Enregistrer&#39;,
+          sparkTitle: &#39;✨ Pensée &amp; Doua&#39;,
+          btnAnother: &#39;Autre idée&#39;,
+          deleteTitle: &#39;Supprimer l’idée ?&#39;,
+          deleteMessage: &#39;Es-tu sûre de vouloir supprimer définitivement cette idée ?&#39;,
+          btnDelete: &#39;Supprimer&#39;,
+          words: &#39;mots&#39;,
+          untitled: &#39;Étincelle sans titre&#39;,
+          toastSaved: &#39;Idée enregistrée sur Google Drive ✨&#39;,
+          toastUpdated: &#39;Idée mise à jour&#39;,
+          toastDeleted: &#39;Idée supprimée&#39;,
+          toastCopied: &#39;Copié dans le presse-papiers&#39;,
+          toastError: &#39;Une erreur est survenue. Réessaie.&#39;,
+          toastVoiceUnsupported: &#39;Dictée vocale non prise en charge ici&#39;,
+          footerText: &#39;Créé avec&#39;,
+          footerPersonal: &#39;pour tes idées — The Second Mind&#39;
+        }
+      };
+
+      const CATEGORY_META = {
+        random: { icon: &#39;zap&#39;, key: &#39;catRandom&#39; },
+        project: { icon: &#39;rocket&#39;, key: &#39;catProject&#39; },
+        creative: { icon: &#39;palette&#39;, key: &#39;catCreative&#39; },
+        study: { icon: &#39;book-open&#39;, key: &#39;catStudy&#39; },
+        thought: { icon: &#39;feather&#39;, key: &#39;catThought&#39; }
+      };
+
+      const SEED_IDEAS = [
+        {
+          id: &#39;seed-1&#39;,
+          title: &#39;سلسلة فيديوهات بصرية هادئة&#39;,
+          content: &#39;فكرة لمقاطع قصيرة بألوان الباستيل تشرح عادة يومية صغيرة في أقل من دقيقة مع موسيقى هادئة.&#39;,
+          category: &#39;creative&#39;,
+          tags: [&#39;محتوى&#39;, &#39;إبداع&#39;],
+          pinned: true,
+          created_at: new Date(Date.now() - 1000 * 60 * 50).toISOString()
+        },
+        {
+          id: &#39;seed-2&#39;,
+          title: &#39;شرارة منتصف الليل&#39;,
+          content: &#39;أجمل الأفكار تأتي فجأة أثناء المشي أو قبل النوم، لذا وجود مكان وردي مريح لالتقاطها فوراً يصنع فرقاً كبيراً.&#39;,
+          category: &#39;random&#39;,
+          tags: [&#39;إلهام&#39;, &#39;تنظيم&#39;],
+          pinned: false,
+          created_at: new Date(Date.now() - 1000 * 60 * 60 * 6).toISOString()
+        }
+      ];
+
+      let currentLang = &#39;ar&#39;;
+      let selectedCategory = &#39;random&#39;;
+      let composerPinned = false;
+      let activeFilter = &#39;all&#39;;
+      let activeTagFilter = null;
+      let searchQuery = &#39;&#39;;
+      let ideas = [];
+      let isLoading = HAS_APPS_SCRIPT;
+      let pendingDeleteId = null;
+      let currentSparkId = null;
+
+      function refreshIcons() {
+        if (window.lucide &amp;&amp; typeof window.lucide.createIcons === &#39;function&#39;) {
+          window.lucide.createIcons();
+        }
+      }
+
+      function t(key) {
+        return (translations[currentLang] &amp;&amp; translations[currentLang][key]) || translations.en[key] || key;
+      }
+
+      function escapeHtml(str) {
+        return String(str || &#39;&#39;)
+          .replace(/&amp;/g, &#39;&amp;amp;&#39;)
+          .replace(/&lt;/g, &#39;&amp;lt;&#39;)
+          .replace(/&gt;/g, &#39;&amp;gt;&#39;)
+          .replace(/&quot;/g, &#39;&amp;quot;&#39;);
+      }
+
+      function parseTags(raw) {
+        if (!raw) return [];
+        return Array.from(
+          new Set(
+            raw
+              .split(/[,،#\s]+/)
+              .map(s =&gt; s.trim())
+              .filter(Boolean)
+              .slice(0, 8)
+          )
+        );
+      }
+
+      function formatDate(iso) {
+        try {
+          const d = new Date(iso);
+          const loc = currentLang === &#39;ar&#39; ? &#39;ar-EG&#39; : currentLang === &#39;fr&#39; ? &#39;fr-FR&#39; : &#39;en-US&#39;;
+          return new Intl.DateTimeFormat(loc, { day: &#39;numeric&#39;, month: &#39;short&#39;, hour: &#39;2-digit&#39;, minute: &#39;2-digit&#39; }).format(d);
+        } catch (e) {
+          return String(iso || &#39;&#39;);
+        }
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard &amp;&amp; navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(
+            () =&gt; showToast(t(&#39;toastCopied&#39;)),
+            () =&gt; fallbackCopy(text)
+          );
+        } else {
+          fallbackCopy(text);
+        }
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement(&#39;textarea&#39;);
+        ta.value = text;
+        ta.style.position = &#39;fixed&#39;;
+        ta.style.opacity = &#39;0&#39;;
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand(&#39;copy&#39;);
+          showToast(t(&#39;toastCopied&#39;));
+        } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      let toastTimer;
+      function showToast(msg) {
+        const toast = document.getElementById(&#39;toast&#39;);
+        document.getElementById(&#39;toastText&#39;).textContent = msg;
+        toast.classList.add(&#39;show&#39;);
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() =&gt; toast.classList.remove(&#39;show&#39;), 3400);
+      }
+
+      // ============================================================
+      // DATA BRIDGE: GOOGLE APPS SCRIPT (LIVE) + LOCALSTORAGE (PREVIEW)
+      // ============================================================
+      function loadPreviewIdeas() {
+        try {
+          const raw = localStorage.getItem(STORAGE_IDEAS_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) return parsed;
+          }
+        } catch (e) {}
+        return SEED_IDEAS.map(i =&gt; ({ ...i, tags: [...i.tags] }));
+      }
+
+      function savePreviewIdeas() {
+        try {
+          localStorage.setItem(STORAGE_IDEAS_KEY, JSON.stringify(ideas));
+        } catch (e) {}
+      }
+
+      function runServer(fnName, arg) {
+        return new Promise((resolve, reject) =&gt; {
+          const runner = window.google.script.run
+            .withSuccessHandler(resolve)
+            .withFailureHandler(reject);
+          if (typeof arg === &#39;undefined&#39;) runner[fnName]();
+          else runner[fnName](arg);
+        });
+      }
+
+      async function fetchIdeas() {
+        if (HAS_APPS_SCRIPT) {
+          isLoading = true;
+          renderVault();
+          try {
+            const res = await runServer(&#39;getInitialData&#39;);
+            ideas = (res &amp;&amp; Array.isArray(res.ideas)) ? res.ideas : [];
+          } catch (err) {
+            showToast(t(&#39;toastError&#39;));
+          } finally {
+            isLoading = false;
+            renderVault();
+          }
+        } else {
+          ideas = loadPreviewIdeas();
+          isLoading = false;
+          renderVault();
+        }
+      }
+
+      async function createIdea(payload) {
+        if (HAS_APPS_SCRIPT) {
+          const res = await runServer(&#39;saveIdea&#39;, payload);
+          ideas = (res &amp;&amp; Array.isArray(res.ideas)) ? res.ideas : ideas;
+        } else {
+          ideas.unshift({
+            ...payload,
+            id: &#39;local-&#39; + Date.now() + &#39;-&#39; + Math.random().toString(36).slice(2, 6),
+            created_at: new Date().toISOString()
+          });
+          savePreviewIdeas();
+        }
+      }
+
+      async function editIdea(payload) {
+        if (HAS_APPS_SCRIPT) {
+          const res = await runServer(&#39;updateIdea&#39;, payload);
+          ideas = (res &amp;&amp; Array.isArray(res.ideas)) ? res.ideas : ideas;
+        } else {
+          const idx = ideas.findIndex(i =&gt; i.id === payload.id);
+          if (idx !== -1) {
+            ideas[idx] = { ...ideas[idx], ...payload };
+            savePreviewIdeas();
+          }
+        }
+      }
+
+      async function removeIdea(id) {
+        if (HAS_APPS_SCRIPT) {
+          const res = await runServer(&#39;deleteIdea&#39;, id);
+          ideas = (res &amp;&amp; Array.isArray(res.ideas)) ? res.ideas : ideas;
+        } else {
+          ideas = ideas.filter(i =&gt; i.id !== id);
+          savePreviewIdeas();
+        }
+      }
+
+      // ============================================================
+      // UI RENDERING
+      // ============================================================
+      function setLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === &#39;ar&#39; ? &#39;rtl&#39; : &#39;ltr&#39;;
+
+        document.querySelectorAll(&#39;.lang-btn&#39;).forEach(btn =&gt; {
+          btn.classList.toggle(&#39;active&#39;, btn.dataset.lang === lang);
+        });
+
+        document.querySelectorAll(&#39;[data-i18n]&#39;).forEach(el =&gt; {
+          const key = el.getAttribute(&#39;data-i18n&#39;);
+          el.textContent = t(key);
+        });
+
+        document.querySelectorAll(&#39;[data-i18n-placeholder]&#39;).forEach(el =&gt; {
+          const key = el.getAttribute(&#39;data-i18n-placeholder&#39;);
+          el.setAttribute(&#39;placeholder&#39;, t(key));
+        });
+
+        updateWordCount();
+        renderFilterPills();
+        renderVault();
+        refreshIcons();
+
+        try {
+          localStorage.setItem(STORAGE_LANG_KEY, lang);
+        } catch (e) {}
+      }
+
+      function switchTab(tab) {
+        document.getElementById(&#39;tabWrite&#39;).classList.toggle(&#39;active&#39;, tab === &#39;write&#39;);
+        document.getElementById(&#39;tabVault&#39;).classList.toggle(&#39;active&#39;, tab === &#39;vault&#39;);
+        document.getElementById(&#39;viewWrite&#39;).classList.toggle(&#39;active&#39;, tab === &#39;write&#39;);
+        document.getElementById(&#39;viewVault&#39;).classList.toggle(&#39;active&#39;, tab === &#39;vault&#39;);
+      }
+
+      function updateWordCount() {
+        const text = document.getElementById(&#39;contentInput&#39;).value.trim();
+        const count = text ? text.split(/\s+/).length : 0;
+        document.getElementById(&#39;wordCountText&#39;).textContent = `${count} ${t(&#39;words&#39;)}`;
+      }
+
+      function renderFilterPills() {
+        const container = document.getElementById(&#39;filterPills&#39;);
+        const items = [
+          { id: &#39;all&#39;, label: t(&#39;catAll&#39;) },
+          { id: &#39;pinned&#39;, label: &#39;📌 &#39; + t(&#39;catPinned&#39;) },
+          { id: &#39;random&#39;, label: t(&#39;catRandom&#39;) },
+          { id: &#39;project&#39;, label: t(&#39;catProject&#39;) },
+          { id: &#39;creative&#39;, label: t(&#39;catCreative&#39;) },
+          { id: &#39;study&#39;, label: t(&#39;catStudy&#39;) },
+          { id: &#39;thought&#39;, label: t(&#39;catThought&#39;) }
+        ];
+
+        container.innerHTML =
+          items
+            .map(
+              item =&gt; `
+            &lt;button type=&quot;button&quot; class=&quot;filter-pill ${activeFilter === item.id ? &#39;active&#39; : &#39;&#39;}&quot; data-filter=&quot;${item.id}&quot;&gt;
+              ${escapeHtml(item.label)}
+            &lt;/button&gt;`
+            )
+            .join(&#39;&#39;) +
+          (activeTagFilter
+            ? `&lt;button type=&quot;button&quot; class=&quot;filter-pill active&quot; id=&quot;clearTagFilterBtn&quot;&gt;#${escapeHtml(activeTagFilter)} ✕&lt;/button&gt;`
+            : &#39;&#39;);
+
+        container.querySelectorAll(&#39;button[data-filter]&#39;).forEach(btn =&gt; {
+          btn.addEventListener(&#39;click&#39;, () =&gt; {
+            activeFilter = btn.dataset.filter;
+            renderFilterPills();
+            renderVault();
+          });
+        });
+
+        const clearTagBtn = document.getElementById(&#39;clearTagFilterBtn&#39;);
+        if (clearTagBtn) {
+          clearTagBtn.addEventListener(&#39;click&#39;, () =&gt; {
+            activeTagFilter = null;
+            renderFilterPills();
+            renderVault();
+          });
+        }
+      }
+
+      function getFilteredIdeas() {
+        const q = searchQuery.trim().toLowerCase();
+        return [...ideas]
+          .filter(item =&gt; {
+            if (activeFilter === &#39;pinned&#39; &amp;&amp; !item.pinned) return false;
+            if (activeFilter !== &#39;all&#39; &amp;&amp; activeFilter !== &#39;pinned&#39; &amp;&amp; item.category !== activeFilter) return false;
+            if (activeTagFilter &amp;&amp; !(item.tags || []).includes(activeTagFilter)) return false;
+            if (q) {
+              const hay = `${item.title || &#39;&#39;} ${item.content || &#39;&#39;} ${(item.tags || []).join(&#39; &#39;)}`.toLowerCase();
+              if (!hay.includes(q)) return false;
+            }
+            return true;
+          })
+          .sort((a, b) =&gt; {
+            if (Boolean(a.pinned) !== Boolean(b.pinned)) return a.pinned ? -1 : 1;
+            return new Date(b.created_at) - new Date(a.created_at);
+          });
+      }
+
+      function renderVault() {
+        const container = document.getElementById(&#39;ideasContainer&#39;);
+        document.getElementById(&#39;ideaCount&#39;).textContent = ideas.length;
+
+        if (isLoading) {
+          container.innerHTML = `
+            &lt;div class=&quot;empty-state&quot;&gt;
+              &lt;i data-lucide=&quot;loader-2&quot; style=&quot;width:36px;height:36px;color:#ec4899;margin:0 auto;&quot;&gt;&lt;/i&gt;
+              &lt;p style=&quot;margin-top:10px;&quot;&gt;${escapeHtml(t(&#39;loadingText&#39;))}&lt;/p&gt;
+            &lt;/div&gt;`;
+          refreshIcons();
+          return;
+        }
+
+        const list = getFilteredIdeas();
+        if (!list.length) {
+          container.innerHTML = `
+            &lt;div class=&quot;empty-state&quot;&gt;
+              &lt;i data-lucide=&quot;sparkles&quot; style=&quot;width:40px;height:40px;color:#f472b6;margin:0 auto;&quot;&gt;&lt;/i&gt;
+              &lt;h3&gt;${escapeHtml(t(&#39;emptyTitle&#39;))}&lt;/h3&gt;
+              &lt;p&gt;${escapeHtml(t(&#39;emptySub&#39;))}&lt;/p&gt;
+            &lt;/div&gt;`;
+          refreshIcons();
+          return;
+        }
+
+        container.innerHTML = `&lt;div class=&quot;letters-grid&quot;&gt;${list
+          .map(idea =&gt; {
+            const meta = CATEGORY_META[idea.category] || CATEGORY_META.random;
+            const tagsHtml = (idea.tags || [])
+              .map(
+                tag =&gt;
+                  `&lt;button type=&quot;button&quot; class=&quot;tag-chip&quot; data-action=&quot;tag&quot; data-tag=&quot;${escapeHtml(tag)}&quot;&gt;#${escapeHtml(tag)}&lt;/button&gt;`
+              )
+              .join(&#39;&#39;);
+
+            return `
+              &lt;article class=&quot;letter-card ${idea.pinned ? &#39;pinned&#39; : &#39;&#39;}&quot; data-id=&quot;${escapeHtml(idea.id)}&quot;&gt;
+                &lt;div style=&quot;display:flex;flex-direction:column;gap:10px;&quot;&gt;
+                  &lt;div class=&quot;card-top&quot;&gt;
+                    &lt;span class=&quot;status-pill&quot;&gt;&lt;i data-lucide=&quot;${meta.icon}&quot;&gt;&lt;/i&gt; ${escapeHtml(t(meta.key))}&lt;/span&gt;
+                    &lt;div class=&quot;card-icon-actions&quot;&gt;
+                      &lt;button type=&quot;button&quot; class=&quot;mini-icon-btn ${idea.pinned ? &#39;pinned-active&#39; : &#39;&#39;}&quot; data-action=&quot;pin&quot; title=&quot;${escapeHtml(t(&#39;btnPin&#39;))}&quot;&gt;
+                        &lt;i data-lucide=&quot;pin&quot;&gt;&lt;/i&gt;
+                      &lt;/button&gt;
+                      &lt;button type=&quot;button&quot; class=&quot;mini-icon-btn&quot; data-action=&quot;copy&quot; title=&quot;${escapeHtml(t(&#39;btnCopy&#39;))}&quot;&gt;
+                        &lt;i data-lucide=&quot;copy&quot;&gt;&lt;/i&gt;
+                      &lt;/button&gt;
+                      &lt;button type=&quot;button&quot; class=&quot;mini-icon-btn danger&quot; data-action=&quot;delete&quot; title=&quot;${escapeHtml(t(&#39;btnDelete&#39;))}&quot;&gt;
+                        &lt;i data-lucide=&quot;trash-2&quot;&gt;&lt;/i&gt;
+                      &lt;/button&gt;
+                    &lt;/div&gt;
+                  &lt;/div&gt;
+
+                  &lt;h3 class=&quot;letter-subject&quot;&gt;${escapeHtml(idea.title || t(&#39;untitled&#39;))}&lt;/h3&gt;
+                  &lt;p class=&quot;idea-excerpt&quot;&gt;${escapeHtml(idea.content)}&lt;/p&gt;
+                  ${tagsHtml ? `&lt;div class=&quot;tag-row&quot;&gt;${tagsHtml}&lt;/div&gt;` : &#39;&#39;}
+                &lt;/div&gt;
+
+                &lt;div style=&quot;display:flex;flex-direction:column;gap:10px;&quot;&gt;
+                  &lt;div class=&quot;card-footer-meta&quot;&gt;
+                    &lt;span&gt;&lt;i data-lucide=&quot;clock&quot; style=&quot;width:13px;height:13px;&quot;&gt;&lt;/i&gt; ${escapeHtml(formatDate(idea.created_at))}&lt;/span&gt;
+                  &lt;/div&gt;
+                  &lt;button type=&quot;button&quot; class=&quot;card-action-btn&quot; data-action=&quot;edit&quot;&gt;
+                    &lt;i data-lucide=&quot;book-open&quot;&gt;&lt;/i&gt;
+                    &lt;span&gt;${escapeHtml(t(&#39;openEdit&#39;))}&lt;/span&gt;
+                  &lt;/button&gt;
+                &lt;/div&gt;
+              &lt;/article&gt;
+            `;
+          })
+          .join(&#39;&#39;)}&lt;/div&gt;`;
+        refreshIcons();
+      }
+
+      // ============================================================
+      // INTERACTIONS
+      // ============================================================
+      async function handleFormSubmit(e) {
+        e.preventDefault();
+        const contentEl = document.getElementById(&#39;contentInput&#39;);
+        const content = contentEl.value.trim();
+        if (!content) return;
+
+        const btn = document.getElementById(&#39;submitBtn&#39;);
+        btn.disabled = true;
+        btn.innerHTML = `&lt;i data-lucide=&quot;loader-2&quot;&gt;&lt;/i&gt; &lt;span&gt;${escapeHtml(t(&#39;btnSaving&#39;))}&lt;/span&gt;`;
+        refreshIcons();
+
+        const payload = {
+          title: document.getElementById(&#39;titleInput&#39;).value.trim(),
+          content,
+          category: selectedCategory,
+          tags: parseTags(document.getElementById(&#39;tagsInput&#39;).value),
+          pinned: composerPinned
+        };
+
+        try {
+          await createIdea(payload);
+          document.getElementById(&#39;titleInput&#39;).value = &#39;&#39;;
+          contentEl.value = &#39;&#39;;
+          document.getElementById(&#39;tagsInput&#39;).value = &#39;&#39;;
+          composerPinned = false;
+          document.getElementById(&#39;pinToggleBtn&#39;).classList.remove(&#39;active&#39;);
+          updateWordCount();
+          renderVault();
+          showToast(t(&#39;toastSaved&#39;));
+          switchTab(&#39;vault&#39;);
+        } catch (err) {
+          showToast(t(&#39;toastError&#39;));
+        } finally {
+          btn.disabled = false;
+          btn.innerHTML = `&lt;i data-lucide=&quot;sparkles&quot;&gt;&lt;/i&gt; &lt;span&gt;${escapeHtml(t(&#39;btnSave&#39;))}&lt;/span&gt;`;
+          refreshIcons();
+        }
+      }
+
+      function openEditModal(id) {
+        const idea = ideas.find(i =&gt; i.id === id);
+        if (!idea) return;
+        document.getElementById(&#39;editId&#39;).value = idea.id;
+        document.getElementById(&#39;editTitle&#39;).value = idea.title || &#39;&#39;;
+        document.getElementById(&#39;editContent&#39;).value = idea.content || &#39;&#39;;
+        document.getElementById(&#39;editTags&#39;).value = (idea.tags || []).join(&#39;، &#39;);
+        const meta = CATEGORY_META[idea.category] || CATEGORY_META.random;
+        document.getElementById(&#39;editModalMeta&#39;).textContent = `${t(meta.key)} • ${formatDate(idea.created_at)}`;
+        document.getElementById(&#39;editModal&#39;).classList.add(&#39;open&#39;);
+      }
+
+      async function handleEditSave(e) {
+        e.preventDefault();
+        const id = document.getElementById(&#39;editId&#39;).value;
+        const content = document.getElementById(&#39;editContent&#39;).value.trim();
+        if (!content) return;
+        const btn = document.getElementById(&#39;saveEditBtn&#39;);
+        btn.disabled = true;
+        try {
+          await editIdea({
+            id,
+            title: document.getElementById(&#39;editTitle&#39;).value.trim(),
+            content,
+            tags: parseTags(document.getElementById(&#39;editTags&#39;).value)
+          });
+          document.getElementById(&#39;editModal&#39;).classList.remove(&#39;open&#39;);
+          renderVault();
+          showToast(t(&#39;toastUpdated&#39;));
+        } catch (err) {
+          showToast(t(&#39;toastError&#39;));
+        } finally {
+          btn.disabled = false;
+        }
+      }
+
+      const ARABIC_SPARKS = [
+        { id: &#39;sp-1&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ إنّي أسألك علماً نافعاً، ورزقاً طيباً، وعملاً متقبلاً.&#39; },
+        { id: &#39;sp-2&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ اشرح لي صدري، ويسّر لي أمري، وبارك لي في وقتي وجهدي.&#39; },
+        { id: &#39;sp-3&#39;, type: &#39;دعاء&#39;, text: &#39;يا حيّ يا قيّوم برحمتك أستغيث، أصلح لي شأني كلّه ولا تكلني إلى نفسي طرفة عين.&#39; },
+        { id: &#39;sp-4&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ يا معلّم إبراهيم علّمني، ويا مفهّم سليمان فهّمني، وزدني علماً ونوراً.&#39; },
+        { id: &#39;sp-5&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ إنّي أستودعك ما قرأتُ وما حفظتُ وما تعلّمتُ، فردّه إليّ عند حاجتي إليه.&#39; },
+        { id: &#39;sp-6&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ ارزقني طمأنينةً تسع صدري، وتوفيقاً يرافق خطاي، وفتحاً قريباً في كل ما أرجوه.&#39; },
+        { id: &#39;sp-7&#39;, type: &#39;دعاء&#39;, text: &#39;ربّ إنّي لما أنزلتَ إليّ من خيرٍ فقير، فاجعل لي من كل همٍّ فرجاً ومن كل ضيقٍ مخرجاً.&#39; },
+        { id: &#39;sp-8&#39;, type: &#39;دعاء&#39;, text: &#39;اللهمّ اجعل القادم من أيامي أجمل مما مضى، وبارك لي في صحتي ووقتي وأحبتي.&#39; },
+        { id: &#39;sp-9&#39;, type: &#39;حكمة عربية&#39;, text: &#39;العلم صيدٌ والكتابة قيدُه، فقيّد صيودك بالحبال الواثقة.&#39; },
+        { id: &#39;sp-10&#39;, type: &#39;حكمة عربية&#39;, text: &#39;قليلٌ دائمٌ خيرٌ من كثيرٍ منقطع.&#39; },
+        { id: &#39;sp-11&#39;, type: &#39;حكمة عربية&#39;, text: &#39;لا تستصغر فكرةً صغيرة؛ فإنّ السيل يبدأ بقطرة، والعلم يبدأ بسؤال.&#39; },
+        { id: &#39;sp-12&#39;, type: &#39;حكمة عربية&#39;, text: &#39;ما خاب من استخار، ولا ندم من استشار، ولا ضاع جهدٌ أُخلصت فيه النيّة.&#39; },
+        { id: &#39;sp-13&#39;, type: &#39;إشراقة&#39;, text: &#39;الهدوء في التفكير، والصدق في السعي، والصبر على الطريق؛ ثلاثةٌ لا تجتمع إلا أثمرت.&#39; },
+        { id: &#39;sp-14&#39;, type: &#39;إشراقة&#39;, text: &#39;تذكّري دائماً أنّكِ لستِ مطالبةً بالكمال، بل بالاستمرار بإحسان.&#39; },
+        { id: &#39;sp-15&#39;, type: &#39;تأمل&#39;, text: &#39;دوّني خواطركِ كما تأتي؛ فربّ جملةٍ تكتبينها اليوم تكون مفتاحاً لبابٍ عظيمٍ غداً.&#39; },
+        { id: &#39;sp-16&#39;, type: &#39;إشراقة&#39;, text: &#39;إذا أغلقتِ باب التشتّت وفتحتِ باب التركيز، اتّسع يومكِ لما ظننتِه مستحيلاً.&#39; },
+        { id: &#39;sp-17&#39;, type: &#39;تأمل&#39;, text: &#39;كلّ خطوةٍ هادئةٍ نحو هدفكِ، وإن بدت يسيرة، هي انتصارٌ على التردّد.&#39; },
+        { id: &#39;sp-18&#39;, type: &#39;حكمة عربية&#39;, text: &#39;من رام العُلا سهرَ الليالي، ومن زرع الإتقان حصد التوفيق.&#39; }
+      ];
+
+      function openRandomSpark() {
+        let pool = ARABIC_SPARKS;
+        if (pool.length &gt; 1 &amp;&amp; currentSparkId) {
+          pool = pool.filter(item =&gt; item.id !== currentSparkId);
+        }
+        const pick = pool[Math.floor(Math.random() * pool.length)];
+        currentSparkId = pick.id;
+        document.getElementById(&#39;sparkMeta&#39;).textContent = pick.type;
+        document.getElementById(&#39;sparkBody&#39;).innerHTML = `
+          &lt;div dir=&quot;rtl&quot; style=&quot;font-family:&#39;Amiri&#39;, serif; font-size:1.45rem; line-height:2; text-align:center; padding:8px 4px; color:var(--text-main);&quot;&gt;
+            «${escapeHtml(pick.text)}»
+          &lt;/div&gt;
+        `;
+        document.getElementById(&#39;sparkModal&#39;).classList.add(&#39;open&#39;);
+      }
+
+      let recognition = null;
+      let listening = false;
+      function toggleVoice() {
+        const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!SR) {
+          showToast(t(&#39;toastVoiceUnsupported&#39;));
+          return;
+        }
+        if (listening &amp;&amp; recognition) {
+          recognition.stop();
+          return;
+        }
+        const btn = document.getElementById(&#39;voiceBtn&#39;);
+        const label = document.getElementById(&#39;voiceLabel&#39;);
+        const contentEl = document.getElementById(&#39;contentInput&#39;);
+
+        recognition = new SR();
+        recognition.lang = currentLang === &#39;ar&#39; ? &#39;ar-SA&#39; : currentLang === &#39;fr&#39; ? &#39;fr-FR&#39; : &#39;en-US&#39;;
+        recognition.interimResults = false;
+
+        recognition.onstart = () =&gt; {
+          listening = true;
+          btn.classList.add(&#39;listening&#39;);
+          label.textContent = t(&#39;btnListening&#39;);
+        };
+        recognition.onresult = ev =&gt; {
+          const spoken = ev.results[0][0].transcript;
+          contentEl.value = contentEl.value ? `${contentEl.value.trim()} ${spoken}` : spoken;
+          updateWordCount();
+        };
+        recognition.onend = () =&gt; {
+          listening = false;
+          btn.classList.remove(&#39;listening&#39;);
+          label.textContent = t(&#39;btnVoice&#39;);
+        };
+        recognition.onerror = () =&gt; {
+          listening = false;
+          btn.classList.remove(&#39;listening&#39;);
+          label.textContent = t(&#39;btnVoice&#39;);
+        };
+        try {
+          recognition.start();
+        } catch (e) {}
+      }
+
+      function bindEvents() {
+        document.querySelectorAll(&#39;.lang-btn&#39;).forEach(btn =&gt; {
+          btn.addEventListener(&#39;click&#39;, () =&gt; setLanguage(btn.dataset.lang));
+        });
+
+        document.getElementById(&#39;tabWrite&#39;).addEventListener(&#39;click&#39;, () =&gt; switchTab(&#39;write&#39;));
+        document.getElementById(&#39;tabVault&#39;).addEventListener(&#39;click&#39;, () =&gt; switchTab(&#39;vault&#39;));
+        document.getElementById(&#39;randomSparkBtn&#39;).addEventListener(&#39;click&#39;, openRandomSpark);
+
+        document.querySelectorAll(&#39;#categoryGrid .mood-chip&#39;).forEach(chip =&gt; {
+          chip.addEventListener(&#39;click&#39;, () =&gt; {
+            selectedCategory = chip.dataset.cat;
+            document.querySelectorAll(&#39;#categoryGrid .mood-chip&#39;).forEach(c =&gt; c.classList.toggle(&#39;selected&#39;, c === chip));
+          });
+        });
+
+        document.getElementById(&#39;pinToggleBtn&#39;).addEventListener(&#39;click&#39;, () =&gt; {
+          composerPinned = !composerPinned;
+          document.getElementById(&#39;pinToggleBtn&#39;).classList.toggle(&#39;active&#39;, composerPinned);
+        });
+
+        document.getElementById(&#39;contentInput&#39;).addEventListener(&#39;input&#39;, updateWordCount);
+        document.getElementById(&#39;contentInput&#39;).addEventListener(&#39;keydown&#39;, e =&gt; {
+          if ((e.ctrlKey || e.metaKey) &amp;&amp; e.key === &#39;Enter&#39;) handleFormSubmit(e);
+        });
+
+        document.getElementById(&#39;ideaForm&#39;).addEventListener(&#39;submit&#39;, handleFormSubmit);
+        document.getElementById(&#39;voiceBtn&#39;).addEventListener(&#39;click&#39;, toggleVoice);
+
+        document.getElementById(&#39;searchInput&#39;).addEventListener(&#39;input&#39;, e =&gt; {
+          searchQuery = e.target.value;
+          renderVault();
+        });
+
+        document.getElementById(&#39;ideasContainer&#39;).addEventListener(&#39;click&#39;, async e =&gt; {
+          const btn = e.target.closest(&#39;[data-action]&#39;);
+          if (!btn) return;
+          const card = btn.closest(&#39;.letter-card&#39;);
+          if (!card) return;
+          const id = card.dataset.id;
+          const action = btn.dataset.action;
+          const idea = ideas.find(i =&gt; i.id === id);
+          if (!idea) return;
+
+          if (action === &#39;pin&#39;) {
+            try {
+              await editIdea({ id, pinned: !idea.pinned });
+              renderVault();
+            } catch (err) {
+              showToast(t(&#39;toastError&#39;));
+            }
+          } else if (action === &#39;copy&#39;) {
+            copyText(idea.title ? `${idea.title}\n${idea.content}` : idea.content);
+          } else if (action === &#39;edit&#39;) {
+            openEditModal(id);
+          } else if (action === &#39;delete&#39;) {
+            pendingDeleteId = id;
+            document.getElementById(&#39;deleteModal&#39;).classList.add(&#39;open&#39;);
+          } else if (action === &#39;tag&#39;) {
+            activeTagFilter = activeTagFilter === btn.dataset.tag ? null : btn.dataset.tag;
+            renderFilterPills();
+            renderVault();
+          }
+        });
+
+        document.getElementById(&#39;editForm&#39;).addEventListener(&#39;submit&#39;, handleEditSave);
+        document.getElementById(&#39;closeEditModal&#39;).addEventListener(&#39;click&#39;, () =&gt; document.getElementById(&#39;editModal&#39;).classList.remove(&#39;open&#39;));
+        document.getElementById(&#39;cancelEditBtn&#39;).addEventListener(&#39;click&#39;, () =&gt; document.getElementById(&#39;editModal&#39;).classList.remove(&#39;open&#39;));
+        document.getElementById(&#39;copyEditBtn&#39;).addEventListener(&#39;click&#39;, () =&gt; {
+          const title = document.getElementById(&#39;editTitle&#39;).value.trim();
+          const body = document.getElementById(&#39;editContent&#39;).value.trim();
+          copyText(title ? `${title}\n${body}` : body);
+        });
+        document.getElementById(&#39;editModal&#39;).addEventListener(&#39;click&#39;, e =&gt; {
+          if (e.target.id === &#39;editModal&#39;) e.currentTarget.classList.remove(&#39;open&#39;);
+        });
+
+        document.getElementById(&#39;anotherSparkBtn&#39;).addEventListener(&#39;click&#39;, openRandomSpark);
+        document.getElementById(&#39;closeSparkModal&#39;).addEventListener(&#39;click&#39;, () =&gt; document.getElementById(&#39;sparkModal&#39;).classList.remove(&#39;open&#39;));
+        document.getElementById(&#39;copySparkBtn&#39;).addEventListener(&#39;click&#39;, () =&gt; {
+          const pick = ARABIC_SPARKS.find(i =&gt; i.id === currentSparkId);
+          if (pick) copyText(pick.text);
+        });
+        document.getElementById(&#39;sparkModal&#39;).addEventListener(&#39;click&#39;, e =&gt; {
+          if (e.target.id === &#39;sparkModal&#39;) e.currentTarget.classList.remove(&#39;open&#39;);
+        });
+
+        document.getElementById(&#39;closeDeleteModal&#39;).addEventListener(&#39;click&#39;, () =&gt; document.getElementById(&#39;deleteModal&#39;).classList.remove(&#39;open&#39;));
+        document.getElementById(&#39;cancelDeleteBtn&#39;).addEventListener(&#39;click&#39;, () =&gt; document.getElementById(&#39;deleteModal&#39;).classList.remove(&#39;open&#39;));
+        document.getElementById(&#39;confirmDeleteBtn&#39;).addEventListener(&#39;click&#39;, async () =&gt; {
+          if (!pendingDeleteId) return;
+          const idToDel = pendingDeleteId;
+          pendingDeleteId = null;
+          document.getElementById(&#39;deleteModal&#39;).classList.remove(&#39;open&#39;);
+          try {
+            await removeIdea(idToDel);
+            renderVault();
+            showToast(t(&#39;toastDeleted&#39;));
+          } catch (err) {
+            showToast(t(&#39;toastError&#39;));
+          }
+        });
+        document.getElementById(&#39;deleteModal&#39;).addEventListener(&#39;click&#39;, e =&gt; {
+          if (e.target.id === &#39;deleteModal&#39;) e.currentTarget.classList.remove(&#39;open&#39;);
+        });
+      }
+
+      function init() {
+        let savedLang = &#39;ar&#39;;
+        try {
+          const stored = localStorage.getItem(STORAGE_LANG_KEY);
+          if (stored &amp;&amp; translations[stored]) savedLang = stored;
+        } catch (e) {}
+
+        bindEvents();
+        setLanguage(savedLang);
+        fetchIdeas();
+      }
+
+      window.addEventListener(&#39;DOMContentLoaded&#39;, init);
+    })();
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
