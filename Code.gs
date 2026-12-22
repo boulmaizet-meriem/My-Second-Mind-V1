@@ -1,4 +1,4 @@
-const APP_ICON_URL = 'https://raw.githubusercontent.com/boulmaizet-meriem/My-Second-Mind-V1/main/the-second-mind-icon.png';
+const APP_ICON_URL = 'https://github.com/boulmaizet-meriem/My-Second-Mind-V1/blob/main/the-second-mind-icon.png';
 function doGet() {
   const output = HtmlService.createHtmlOutputFromFile('Index')
     .setTitle('The Second Mind — Boulmaizet Meriem')
